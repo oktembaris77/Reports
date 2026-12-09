@@ -1,8 +1,8 @@
 {
   "project": "PergEng",
-  "filename": "Perg_F2Cumulative_20261209_214848_0432d53c_FAIL_1796842339706966100.zip",
-  "path": "PergEng/Perg_F2Cumulative_20261209_214848_0432d53c_FAIL_1796842339706966100_69ff5c95aa54d1f0.zip",
-  "sha256": "69ff5c95aa54d1f0823a3196f4c4191d3577dd54964f34eabe174e68c3a73e98",
-  "size_bytes": 214070,
+  "filename": "Perg_F2MixedFollowup_20261209_221239_ce9e810e_PASS_1796843802132967500.zip",
+  "path": "PergEng/Perg_F2MixedFollowup_20261209_221239_ce9e810e_PASS_1796843802132967500_9d0e9e0e1b01efbb.zip",
+  "sha256": "9d0e9e0e1b01efbb874db1807a64d98e0acc22a5a40635ee82e963bc60aaa883",
+  "size_bytes": 200244,
   "branch": "main"
 }
