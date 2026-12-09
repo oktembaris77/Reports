@@ -1,8 +1,8 @@
 {
   "project": "PergEng",
-  "filename": "Perg_F2StableCheckpoint_20261209_235023_6a5798dc_FAIL_1796849564010058800.zip",
-  "path": "PergEng/Perg_F2StableCheckpoint_20261209_235023_6a5798dc_FAIL_1796849564010058800_e5638dc0d9cacb5c.zip",
-  "sha256": "e5638dc0d9cacb5c8e67c0ac152593f0bde4de072ac46658b1904c2a789f1f94",
-  "size_bytes": 187242,
+  "filename": "Perg_F2StableCheckpoint_20261210_000135_c6733ee4_PASS_1796850571744170400.zip",
+  "path": "PergEng/Perg_F2StableCheckpoint_20261210_000135_c6733ee4_PASS_1796850571744170400_2e5a530c35b260c7.zip",
+  "sha256": "2e5a530c35b260c7988068ac916377c24c2d55cfb4847c1ac35e749d3f0ff831",
+  "size_bytes": 364055,
   "branch": "main"
 }
