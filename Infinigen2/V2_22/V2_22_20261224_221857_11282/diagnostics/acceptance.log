@@ -1,0 +1,33 @@
+Seed 0 PASS
+Seed 3 PASS
+Seed 17 PASS
+Seed 29 PASS
+Seed 0 PASS
+Seed 3 PASS
+Seed 17 PASS
+Seed 29 PASS
+Seed 0 PASS
+Seed 3 PASS
+Seed 17 PASS
+Seed 29 PASS
+Seed 0 PASS
+Seed 3 PASS
+Seed 17 FAIL
+Seed 29 PASS
+Seed 3 PASS
+Seed 0 PASS
+Seed 29 PASS
+Seed 17 PASS
+Seed 0 FAIL
+Seed 3 FAIL
+Seed 29 PASS
+Seed 17 PASS
+Seed 3 PASS
+Seed 0 PASS
+Seed 17 PASS
+Seed 29 PASS
+Traceback (most recent call last):
+  File "<local-path>", line 76, in <module>
+  File "<local-path>", line 72, in main
+           ^^^^^^^^^^^
+AssertionError: Missing accepted coverage: [('bathroom', 'reference')]
