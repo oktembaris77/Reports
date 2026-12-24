@@ -1,0 +1,13 @@
+{
+  "stage": "V2.19A HF1",
+  "run": "V2_19A_HF1_20261224_173900_102546",
+  "status": "PASS",
+  "steps": {
+    "custom_categories": 0,
+    "custom_acceptance": 0,
+    "regression": 0,
+    "pytest": 0,
+    "acceptance": 0,
+    "unit": 0
+  }
+}
