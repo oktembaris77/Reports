@@ -1,0 +1,18 @@
+Snapshot: custom_3
+Adaptation attempt 1/8
+Adaptation attempt 2/8
+Adaptation attempt 3/8
+Adaptation attempt 4/8
+Adaptation attempt 5/8
+Adaptation attempt 6/8
+Snapshot: attempt_05
+Custom sofa adaptation PASS
+[23:25:49.358] [generate] [ERROR] | Custom category storage FAIL: visible=0 custom=0
+[23:25:49.632] [generate] [ERROR] | Layout check FAIL: unnamed
+[23:25:49.633] [generate] [ERROR] | Layout check FAIL: unnamed
+[23:25:49.633] [generate] [ERROR] | Layout check FAIL: custom_storage_present
+Traceback (most recent call last):
+  File "<local-path>", line 30, in <module>
+  File "<local-path>", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['<local-path>', '-X', 'faulthandler', '-m', 'infinigen2.generate', 'room_bedroom_rand', '--seed', '5', '--validate-layout', '--save_blend', '--output', '<local-path>', '--custom-asset', 'storage', '<local-path>', '+X']' returned non-zero exit status 1.
