@@ -1,15 +1,15 @@
 {
-  "stage": "V2.19 FINAL HF2",
-  "run": "V2_19_FINAL_HF2_20261224_211339_6101",
-  "status": "FAIL",
+  "stage": "V2.19 FINAL HF3",
+  "run": "V2_19_FINAL_HF3_20261224_214141_7626",
+  "status": "PASS",
   "steps": {
-    "final_acceptance": 1,
-    "custom_categories": 0,
-    "custom_acceptance": 0,
-    "regression": 0,
-    "pytest": 0,
     "reporting": 0,
+    "unit": 0,
+    "pytest": 0,
     "acceptance": 0,
-    "unit": 0
+    "custom_acceptance": 0,
+    "custom_categories": 0,
+    "final_acceptance": 0,
+    "regression": 0
   }
 }
