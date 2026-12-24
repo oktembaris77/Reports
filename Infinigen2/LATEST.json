@@ -1,11 +1,11 @@
 {
-  "stage": "V2.18 HF1",
-  "run": "V2_18_HF1_20261224_104038_92525",
-  "status": "FAIL",
+  "stage": "V2.18 HF2",
+  "run": "V2_18_HF2_20261224_105350_94139",
+  "status": "PASS",
   "steps": {
     "regression": 0,
     "pytest": 0,
-    "acceptance": 139,
+    "acceptance": 0,
     "unit": 0
   }
 }
