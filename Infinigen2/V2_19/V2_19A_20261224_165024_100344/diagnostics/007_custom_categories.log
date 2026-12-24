@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<local-path>", line 13, in <module>
+  File "<local-path>", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['<local-path>', '-X', 'faulthandler', '-m', 'infinigen2.generate', 'room_livingroom_rand', '--seed', '5', '--room-shape', 'rectangle', '--retry-livingroom', '--validate-layout', '--save_blend', '--output', '<local-path>', '--custom-asset', 'coffee_table', '<local-path>', '+X']' returned non-zero exit status 1.

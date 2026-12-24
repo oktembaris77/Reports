@@ -1,0 +1,13 @@
+{
+  "stage": "V2.19A",
+  "run": "V2_19A_20261224_165024_100344",
+  "status": "FAIL",
+  "steps": {
+    "custom_categories": 1,
+    "custom_acceptance": 0,
+    "regression": 0,
+    "pytest": 0,
+    "acceptance": 0,
+    "unit": 0
+  }
+}

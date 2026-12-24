@@ -1,8 +1,9 @@
 {
-  "stage": "V2.19",
-  "run": "V2_19_20261224_110928_97535",
-  "status": "PASS",
+  "stage": "V2.19A",
+  "run": "V2_19A_20261224_165024_100344",
+  "status": "FAIL",
   "steps": {
+    "custom_categories": 1,
     "custom_acceptance": 0,
     "regression": 0,
     "pytest": 0,
