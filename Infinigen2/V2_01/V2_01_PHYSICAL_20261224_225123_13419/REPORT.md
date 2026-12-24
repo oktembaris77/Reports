@@ -1,0 +1,3 @@
+# V2.01 — multi-room physical evidence, acceptance open
+
+A 10 × 8 m two-room house, seed 3, was audited with existing FCL, floor/center support and 60 cm entrance-clearance functions. Both sides of the shared doorway passed. The raw pairwise check recorded bed/mattress, three mattress/soft-item and table/rug contacts and no other pair contacts among 22 meshes. The floor check did not support seven objects directly. A second run confirmed the mattress on the bed, both lamps on tables, and the plant pot on a circular table. The three mattress-contact aliases did not pass the center support probe. This does not determine whether contact penetration is acceptable or an actual support failure. Complete semantic support and contact validation remains open.
