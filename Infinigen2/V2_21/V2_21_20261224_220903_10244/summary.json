@@ -1,0 +1,160 @@
+{
+  "stage": "V2.21",
+  "run": "V2_21_20261224_220903_10244",
+  "status": "PASS",
+  "source_commit": "05ce3772",
+  "batches": [
+    {
+      "workers": 1,
+      "threads_per_worker": 4,
+      "seconds": 165.391,
+      "peak_sampled_child_rss_kib": 851008,
+      "jobs": {
+        "0": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 22.978
+        },
+        "1": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 28.602
+        },
+        "2": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 32.53
+        },
+        "3": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 31.906
+        },
+        "4": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 26.59
+        },
+        "5": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 22.775
+        }
+      }
+    },
+    {
+      "workers": 2,
+      "threads_per_worker": 2,
+      "seconds": 89.909,
+      "peak_sampled_child_rss_kib": 1499448,
+      "jobs": {
+        "0": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 23.899
+        },
+        "1": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 29.934
+        },
+        "2": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 32.466
+        },
+        "3": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 35.975
+        },
+        "4": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 28.124
+        },
+        "5": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 23.797
+        }
+      }
+    },
+    {
+      "workers": 4,
+      "threads_per_worker": 1,
+      "seconds": 83.024,
+      "peak_sampled_child_rss_kib": 2879796,
+      "jobs": {
+        "0": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 40.554
+        },
+        "1": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 50.415
+        },
+        "2": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 51.931
+        },
+        "3": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 59.592
+        },
+        "4": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 39.637
+        },
+        "5": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 32.505
+        }
+      }
+    },
+    {
+      "workers": 6,
+      "threads_per_worker": 1,
+      "seconds": 79.96,
+      "peak_sampled_child_rss_kib": 4525976,
+      "jobs": {
+        "0": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 68.034
+        },
+        "1": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 71.803
+        },
+        "2": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 79.253
+        },
+        "3": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 79.446
+        },
+        "4": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 79.94
+        },
+        "5": {
+          "exit_code": 0,
+          "status": "PASS",
+          "seconds": 77.715
+        }
+      }
+    }
+  ]
+}

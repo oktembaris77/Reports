@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<local-path>", line 53, in skip_teardown_on_exit
+  File "<local-path>", line 1335, in main
+  File "<local-path>", line 1128, in _main
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<local-path>", line 414, in _resolve_all_generators
+           ^
+  File "<local-path>", line 417, in <listcomp>
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<local-path>", line 394, in _resolve_generator
+    raise ValueError(
+ValueError: No generator found for room_missing_rand - no matches in manifest and found no fallback category from options [('Object', 'objects'), ('Scene', 'scenes'), ('Exporter', 'exporters'), ('Material', 'materials'), ('Mask', 'masks'), ('Displacement', 'displacements'), ('Material', 'shaders.composites')]
