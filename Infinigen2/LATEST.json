@@ -1,8 +1,9 @@
 {
-  "stage": "V2.18 HF2",
-  "run": "V2_18_HF2_20261224_105350_94139",
+  "stage": "V2.19",
+  "run": "V2_19_20261224_110928_97535",
   "status": "PASS",
   "steps": {
+    "custom_acceptance": 0,
     "regression": 0,
     "pytest": 0,
     "acceptance": 0,
