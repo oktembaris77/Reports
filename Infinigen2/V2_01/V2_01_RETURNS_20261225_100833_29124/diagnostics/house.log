@@ -1,0 +1,8 @@
+E           AssertionError: assert SetupResult(a...ry_objects=[]) == SetupResult(a...ry_objects=[])
+tests/infinigen2/test_house_audit.py:212: AssertionError
+           ^^^^^^^^^^^^^^^^^^^^^^
+E   ValueError: high - low < 0
+_common.pyx:422: ValueError
+FAILED tests/infinigen2/test_house_audit.py::test_real_house_bed_rejection_keeps_room_contents
+FAILED tests/infinigen2/test_house_audit.py::test_real_house_dining_omits_table_when_footprint_cannot_fit
+2 failed, 7 passed in 9.93s
