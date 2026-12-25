@@ -1,0 +1,3 @@
+# V2.01 — pillow contact verified, acceptance open
+
+The seed 3 furnished house returned exactly the three pillows recorded in the earlier physical audit. All three intersected the mattress in the FCL contact check. Rays from above hit the mattress for all 74 mesh vertices per pillow. One vertex per pillow was below the mattress surface, by 9.488 mm at most. The placement routine explicitly lowers pillow placement by 5 percent of loft. The measurements confirm shallow contact in this case. They do not establish complete supported-object, intersection and access coverage for all furnished-house layouts.

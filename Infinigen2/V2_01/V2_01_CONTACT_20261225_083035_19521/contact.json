@@ -1,0 +1,26 @@
+[
+  {
+    "name": "alias_26",
+    "contact": true,
+    "sampled_vertices": 74,
+    "surface_hits": 74,
+    "buried_vertices": 1,
+    "max_vertical_penetration_m": 0.00948847085237503
+  },
+  {
+    "name": "alias_27",
+    "contact": true,
+    "sampled_vertices": 74,
+    "surface_hits": 74,
+    "buried_vertices": 1,
+    "max_vertical_penetration_m": 0.00948847085237503
+  },
+  {
+    "name": "alias_28",
+    "contact": true,
+    "sampled_vertices": 74,
+    "surface_hits": 74,
+    "buried_vertices": 1,
+    "max_vertical_penetration_m": 0.00948847085237503
+  }
+]
