@@ -1,0 +1,20 @@
+{
+  "verified": {
+    "rooms": 7,
+    "decor": 362,
+    "fully_supported": 257,
+    "mounted_pass": 8,
+    "mounted_total": 8,
+    "door_pass": 8,
+    "door_total": 8
+  },
+  "strict": {
+    "rooms": 7,
+    "decor": 247,
+    "fully_supported": 247,
+    "mounted_pass": 8,
+    "mounted_total": 8,
+    "door_pass": 8,
+    "door_total": 8
+  }
+}
