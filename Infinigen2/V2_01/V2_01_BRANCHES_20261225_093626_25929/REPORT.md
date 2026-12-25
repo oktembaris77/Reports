@@ -1,0 +1,2 @@
+# V2.01 — additional house coverage
+Source c9b7d312. Seed 5 failed only after furnishing. Optional storage now preserves reachable door approaches. Postfix seeds 5, 11 and 29 passed 10/10 approaches and all primary footprints. All 11 dispatch choices were exercised with mocks. Bath, wall-anchored sofa and multi-bed setup geometry passed directly. Equipped kitchen and wet-area bath passed. Remaining direct coverage includes house branch-specific ret paths and storage interaction under combined groups. Stage remains open.
