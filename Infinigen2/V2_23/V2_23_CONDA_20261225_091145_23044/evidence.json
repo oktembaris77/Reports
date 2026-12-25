@@ -1,0 +1,23 @@
+[
+  {
+    "name": "libgcc",
+    "version": "16.2.0",
+    "build": "ha9f2e26_10",
+    "files": [],
+    "sha256_verified": true
+  },
+  {
+    "name": "libgomp",
+    "version": "16.2.0",
+    "build": "he0feb66_10",
+    "files": [],
+    "sha256_verified": true
+  },
+  {
+    "name": "libsqlite",
+    "version": "3.55.0",
+    "build": "h0737f62_100",
+    "files": [],
+    "sha256_verified": true
+  }
+]
