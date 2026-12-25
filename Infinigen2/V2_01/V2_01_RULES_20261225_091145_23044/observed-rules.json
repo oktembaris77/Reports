@@ -1,0 +1,154 @@
+{
+  "bathroom_sink_access": {
+    "PASS": "V2_22_20261224_221857_11282/bathroom/holdout/seed_17/metadata.json"
+  },
+  "bathroom_sink_inside_wet_room": {
+    "PASS": "V2_22_20261224_221857_11282/bathroom/holdout/seed_17/metadata.json"
+  },
+  "bathtub_access": {
+    "N/A": "V2_22_20261224_221857_11282/bathroom/holdout/seed_17/metadata.json",
+    "PASS": "V2_22_20261224_221857_11282/bathroom/holdout/seed_29/metadata.json"
+  },
+  "bathtub_inside_wet_room": {
+    "PASS": "V2_22_20261224_221857_11282/bathroom/holdout/seed_29/metadata.json"
+  },
+  "bed_head_at_wall": {
+    "PASS": "V2_19_FINAL_HF3_20261224_214141_7626/custom_bedroom/metadata.json"
+  },
+  "chair_faces_desk": {
+    "PASS": "V2_22_20261224_221857_11282/office/holdout/seed_17/metadata.json"
+  },
+  "chair_faces_table": {
+    "PASS": "V2_19_FINAL_HF3_20261224_214141_7626/custom_diningroom/metadata.json"
+  },
+  "chair_pullback_clear": {
+    "PASS": "V2_19_FINAL_HF3_20261224_214141_7626/custom_diningroom/metadata.json"
+  },
+  "coffee_table_reach": {
+    "N/A": "V2_19_FINAL_HF3_20261224_214141_7626/adapted/attempt_03/metadata.json",
+    "PASS": "V2_19_FINAL_HF3_20261224_214141_7626/custom_3/metadata.json"
+  },
+  "coffee_table_rug_center": {
+    "N/A": "V2_19_FINAL_HF3_20261224_214141_7626/adapted/attempt_03/metadata.json",
+    "PASS": "V2_19_FINAL_HF3_20261224_214141_7626/custom_5/metadata.json"
+  },
+  "cooktop_access": {
+    "PASS": "V2_22_20261224_221857_11282/kitchen/holdout/seed_17/metadata.json"
+  },
+  "cooktop_support": {
+    "PASS": "V2_22_20261224_221857_11282/kitchen/holdout/seed_17/metadata.json"
+  },
+  "decoration_support": {
+    "N/A": "V2_19_FINAL_HF3_20261224_214141_7626/adapted/attempt_03/metadata.json"
+  },
+  "door_clearance": {
+    "N/A": "V2_19_FINAL_HF3_20261224_214141_7626/adapted/attempt_03/metadata.json"
+  },
+  "floor_support": {
+    "PASS": "V2_19_FINAL_HF3_20261224_214141_7626/adapted/attempt_03/metadata.json"
+  },
+  "furniture_intersection": {
+    "PASS": "V2_19_FINAL_HF3_20261224_214141_7626/adapted/attempt_03/metadata.json"
+  },
+  "inside_floor_outline": {
+    "PASS": "V2_19_FINAL_HF3_20261224_214141_7626/adapted/attempt_03/metadata.json"
+  },
+  "monitor_faces_chair": {
+    "PASS": "V2_22_20261224_221857_11282/office/holdout/seed_17/metadata.json"
+  },
+  "monitor_has_desk_support": {
+    "PASS": "V2_22_20261224_221857_11282/office/holdout/seed_17/metadata.json"
+  },
+  "nightstand_at_head": {
+    "N/A": "V2_19_FINAL_HF3_20261224_214141_7626/custom_bedroom/metadata.json",
+    "PASS": "V2_22_20261224_221857_11282/bedroom/holdout/seed_29/metadata.json"
+  },
+  "office_inside_floor": {
+    "PASS": "V2_22_20261224_221857_11282/office/holdout/seed_17/metadata.json"
+  },
+  "polygon_passage": {
+    "PASS": "V2_19_FINAL_HF3_20261224_214141_7626/adapted/attempt_03/metadata.json"
+  },
+  "refrigerator_access": {
+    "PASS": "V2_22_20261224_221857_11282/kitchen/holdout/seed_17/metadata.json"
+  },
+  "required_bathroom_sink": {
+    "PASS": "V2_22_20261224_221857_11282/bathroom/holdout/seed_17/metadata.json"
+  },
+  "required_bed": {
+    "PASS": "V2_19_FINAL_HF3_20261224_214141_7626/custom_bedroom/metadata.json"
+  },
+  "required_cooktop": {
+    "PASS": "V2_22_20261224_221857_11282/kitchen/holdout/seed_17/metadata.json"
+  },
+  "required_countertop": {
+    "PASS": "V2_22_20261224_221857_11282/kitchen/holdout/seed_17/metadata.json"
+  },
+  "required_desk": {
+    "PASS": "V2_22_20261224_221857_11282/office/holdout/seed_17/metadata.json"
+  },
+  "required_dining_chairs": {
+    "PASS": "V2_19_FINAL_HF3_20261224_214141_7626/custom_diningroom/metadata.json"
+  },
+  "required_dining_table": {
+    "PASS": "V2_19_FINAL_HF3_20261224_214141_7626/custom_diningroom/metadata.json"
+  },
+  "required_office_chair": {
+    "PASS": "V2_22_20261224_221857_11282/office/holdout/seed_17/metadata.json"
+  },
+  "required_office_monitor": {
+    "PASS": "V2_22_20261224_221857_11282/office/holdout/seed_17/metadata.json"
+  },
+  "required_refrigerator": {
+    "PASS": "V2_22_20261224_221857_11282/kitchen/holdout/seed_17/metadata.json"
+  },
+  "required_sink": {
+    "FAIL": "V2_22_20261224_221857_11282/kitchen/holdout/seed_17/metadata.json",
+    "PASS": "V2_22_20261224_221857_11282/kitchen/holdout/seed_29/metadata.json"
+  },
+  "required_toilet": {
+    "PASS": "V2_22_20261224_221857_11282/bathroom/holdout/seed_17/metadata.json"
+  },
+  "required_wet_area": {
+    "FAIL": "V2_22_20261224_221857_11282/bathroom/reference/seed_0/metadata.json",
+    "PASS": "V2_22_20261224_221857_11282/bathroom/holdout/seed_17/metadata.json"
+  },
+  "rug_in_front": {
+    "N/A": "V2_19_FINAL_HF3_20261224_214141_7626/adapted/attempt_03/metadata.json",
+    "PASS": "V2_19_FINAL_HF3_20261224_214141_7626/custom_5/metadata.json"
+  },
+  "shower_access": {
+    "N/A": "V2_22_20261224_221857_11282/bathroom/holdout/seed_29/metadata.json",
+    "PASS": "V2_22_20261224_221857_11282/bathroom/holdout/seed_17/metadata.json"
+  },
+  "shower_inside_wet_room": {
+    "PASS": "V2_22_20261224_221857_11282/bathroom/holdout/seed_17/metadata.json"
+  },
+  "side_table_reach": {
+    "N/A": "V2_19_FINAL_HF3_20261224_214141_7626/adapted/attempt_03/metadata.json",
+    "PASS": "V2_19_FINAL_HF3_20261224_214141_7626/custom_coffee_table/metadata.json"
+  },
+  "sink_access": {
+    "PASS": "V2_22_20261224_221857_11282/kitchen/holdout/seed_29/metadata.json"
+  },
+  "sink_within_counter": {
+    "PASS": "V2_22_20261224_221857_11282/kitchen/holdout/seed_29/metadata.json"
+  },
+  "toilet_access": {
+    "PASS": "V2_22_20261224_221857_11282/bathroom/holdout/seed_17/metadata.json"
+  },
+  "toilet_inside_wet_room": {
+    "PASS": "V2_22_20261224_221857_11282/bathroom/holdout/seed_17/metadata.json"
+  },
+  "tv_support": {
+    "N/A": "V2_19_FINAL_HF3_20261224_214141_7626/custom_5/metadata.json",
+    "PASS": "V2_19_FINAL_HF3_20261224_214141_7626/adapted/attempt_03/metadata.json"
+  },
+  "wall_intersection": {
+    "PASS": "V2_19_FINAL_HF3_20261224_214141_7626/adapted/attempt_03/metadata.json"
+  },
+  "wardrobe_access": {
+    "N/A": "V2_22_20261224_221857_11282/bedroom/holdout/seed_17/metadata.json",
+    "PASS": "V2_19_FINAL_HF3_20261224_214141_7626/custom_bedroom/metadata.json"
+  }
+}
