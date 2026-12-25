@@ -1,0 +1,70 @@
+{
+  "seed": 17,
+  "expected_rooms": 2,
+  "actual_rooms": 2,
+  "room_overlap_m2": 0.0,
+  "rooms": [
+    {
+      "room": 0,
+      "mesh_count": 14,
+      "valid_boundary": true,
+      "outside": [],
+      "floor_supported": [
+        "table_dining_circular",
+        "alias_35",
+        "alias_36",
+        "alias_37",
+        "alias_38",
+        "storage_cell_shelf.001",
+        "storage_cell_shelf.004",
+        "storage_cell_shelf.005",
+        "storage_cell_shelf.007"
+      ],
+      "elevated_support_candidates": {
+        "hardware_holder": [],
+        "hardware_hook": [],
+        "hardware_holder.001": [],
+        "hardware_bar": [],
+        "plant_pot.001": [
+          "table_dining_circular"
+        ]
+      },
+      "raw_mesh_intersections": [],
+      "doors": {
+        "6": true
+      }
+    },
+    {
+      "room": 1,
+      "mesh_count": 9,
+      "valid_boundary": true,
+      "outside": [],
+      "floor_supported": [
+        "sofa",
+        "storage_cell_shelf.002",
+        "rug",
+        "table_dining_circular.001",
+        "storage_cell_shelf.003",
+        "storage_cell_shelf.006",
+        "storage_cell_shelf.008"
+      ],
+      "elevated_support_candidates": {
+        "alias_39": [
+          "sofa"
+        ],
+        "alias_40": [
+          "sofa"
+        ]
+      },
+      "raw_mesh_intersections": [
+        [
+          "storage_cell_shelf.002",
+          "rug"
+        ]
+      ],
+      "doors": {
+        "6": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+WARN (bke.modifier): source/blender/blenkernel/intern/modifier.cc:425 BKE_modifier_set_error: Object: "circle", Modifier: "DECIMATE", Modifier requires more than 3 input faces

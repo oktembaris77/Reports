@@ -1,0 +1,88 @@
+{
+  "seed": 3,
+  "expected_rooms": 2,
+  "actual_rooms": 2,
+  "room_overlap_m2": 0.0,
+  "rooms": [
+    {
+      "room": 0,
+      "mesh_count": 10,
+      "valid_boundary": true,
+      "outside": [],
+      "floor_supported": [
+        "bed",
+        "table_dining_1",
+        "table_dining_2",
+        "storage_cell_shelf.001"
+      ],
+      "elevated_support_candidates": {
+        "bed_mattress": [
+          "bed"
+        ],
+        "lamp_1": [
+          "table_dining_1"
+        ],
+        "lamp_2": [
+          "table_dining_2"
+        ],
+        "alias_26": [],
+        "alias_27": [],
+        "alias_28": []
+      },
+      "raw_mesh_intersections": [
+        [
+          "bed",
+          "bed_mattress"
+        ],
+        [
+          "bed_mattress",
+          "alias_26"
+        ],
+        [
+          "bed_mattress",
+          "alias_27"
+        ],
+        [
+          "bed_mattress",
+          "alias_28"
+        ]
+      ],
+      "doors": {
+        "3": true
+      }
+    },
+    {
+      "room": 1,
+      "mesh_count": 12,
+      "valid_boundary": true,
+      "outside": [],
+      "floor_supported": [
+        "sofa",
+        "table_dining_circular",
+        "rug",
+        "table_dining_circular.001",
+        "table_dining_circular.002",
+        "alias_29",
+        "alias_30",
+        "alias_31",
+        "alias_32",
+        "storage_cell_shelf.002",
+        "storage_cell_shelf.004"
+      ],
+      "elevated_support_candidates": {
+        "plant_pot": [
+          "table_dining_circular.002"
+        ]
+      },
+      "raw_mesh_intersections": [
+        [
+          "table_dining_circular",
+          "rug"
+        ]
+      ],
+      "doors": {
+        "3": true
+      }
+    }
+  ]
+}

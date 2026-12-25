@@ -1,0 +1,86 @@
+{
+  "seed": 29,
+  "expected_rooms": 3,
+  "actual_rooms": 3,
+  "room_overlap_m2": 0.0,
+  "rooms": [
+    {
+      "room": 0,
+      "mesh_count": 1,
+      "valid_boundary": true,
+      "outside": [],
+      "floor_supported": [
+        "storage_cell_shelf.007"
+      ],
+      "elevated_support_candidates": {},
+      "raw_mesh_intersections": [],
+      "doors": {
+        "0": true
+      }
+    },
+    {
+      "room": 1,
+      "mesh_count": 11,
+      "valid_boundary": true,
+      "outside": [],
+      "floor_supported": [
+        "storage_cell_shelf.004",
+        "table_dining",
+        "alias_38",
+        "alias_39",
+        "alias_40",
+        "alias_44",
+        "alias_45",
+        "storage_cell_shelf.005",
+        "storage_cell_shelf.006",
+        "storage_cell_shelf.011"
+      ],
+      "elevated_support_candidates": {
+        "bowl.001": [
+          "table_dining"
+        ]
+      },
+      "raw_mesh_intersections": [],
+      "doors": {
+        "0": true,
+        "9": true
+      }
+    },
+    {
+      "room": 2,
+      "mesh_count": 20,
+      "valid_boundary": true,
+      "outside": [],
+      "floor_supported": [
+        "table_dining.001",
+        "alias_41",
+        "alias_42",
+        "alias_43",
+        "alias_46",
+        "alias_47",
+        "alias_48",
+        "alias_49",
+        "alias_50",
+        "alias_51",
+        "alias_52",
+        "storage_cell_shelf.008",
+        "storage_cell_shelf.009",
+        "storage_cell_shelf.012",
+        "storage_cell_shelf.013"
+      ],
+      "elevated_support_candidates": {
+        "hardware_hook": [],
+        "hardware_holder": [],
+        "hardware_bar": [],
+        "hardware_bar.001": [],
+        "plant_pot.006": [
+          "table_dining.001"
+        ]
+      },
+      "raw_mesh_intersections": [],
+      "doors": {
+        "9": true
+      }
+    }
+  ]
+}
