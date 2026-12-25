@@ -1,0 +1,9 @@
+{
+  "stage": "V2.23",
+  "run": "V2_23_RESOLVE_20261225_185136_36544",
+  "status": "PASS",
+  "scope": "evidence_collection",
+  "source_records": 14,
+  "commercial_license": "BLOCKED",
+  "evidence_file": "Infinigen2/V2_23/V2_23_RESOLVE_20261225_185136_36544/license_evidence_public.json"
+}

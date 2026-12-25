@@ -1,0 +1,199 @@
+{
+  "sources": [
+    {
+      "path": "src/infinigen2/objects/leaf_broadleaf.py",
+      "sha256": "a2c7e46de8e28392e4cebd24dd81f66718fc507cc97f057f76e277c4fc7bea64",
+      "matches_review": true
+    },
+    {
+      "path": "src/infinigen2/objects/leaf_maple.py",
+      "sha256": "ebc535b892a8ed19ba9e5ef92ab0e69852ce0382ede5fc974d7d67d0478bd44c",
+      "matches_review": true
+    },
+    {
+      "path": "src/infinigen2/shaders/base_materials/cobble_stone.py",
+      "sha256": "d8b2e6f4be2298dcedc3f638bde2c7e045dd521e3f58f12024268aa64426c260",
+      "matches_review": true
+    },
+    {
+      "path": "src/infinigen2/shaders/base_materials/concrete.py",
+      "sha256": "d221f0a2b902f423be16991b0294d9f82611c56899968436cbdcaa02c1c651b5",
+      "matches_review": true
+    },
+    {
+      "path": "src/infinigen2/shaders/base_materials/cracked_ground.py",
+      "sha256": "2bf8ff53a4b4acffc949bdf48f651f4c86caeff50d57e922b7c05927e8f86e94",
+      "matches_review": true
+    },
+    {
+      "path": "src/infinigen2/shaders/base_materials/dirt.py",
+      "sha256": "9641e149c35fcf0c48667e7d37e3ebc0397baad7ceff19d3353c2ef36bb280ba",
+      "matches_review": true
+    },
+    {
+      "path": "src/infinigen2/shaders/base_materials/leather.py",
+      "sha256": "315fde05660417b59c49d0a930a1558d85399f05d808693869514da89ce13a56",
+      "matches_review": true
+    },
+    {
+      "path": "src/infinigen2/shaders/base_materials/metal_brushed.py",
+      "sha256": "e76234dac681ff8818f885592ea101b9af60e2ff7d9fa99e1b0d2b2526e9e724",
+      "matches_review": true
+    },
+    {
+      "path": "src/infinigen2/shaders/base_materials/metal_hammered.py",
+      "sha256": "a46a865ca7843f4c716c537ce7d8ff9a01c76ed65d642f8bad1066f04add507b",
+      "matches_review": true
+    },
+    {
+      "path": "src/infinigen2/shaders/base_materials/sand.py",
+      "sha256": "dd7a3e90dad23f916c9bbc3e09dce362225f7e566108f82320c7836af3023553",
+      "matches_review": true
+    },
+    {
+      "path": "src/infinigen2/shaders/base_materials/stone.py",
+      "sha256": "d152dee15d407c0d962cec7c9778a1e1432e16618932b3862d7cf677c14e7299",
+      "matches_review": true
+    },
+    {
+      "path": "src/infinigen2/shaders/base_materials/terrazzo.py",
+      "sha256": "008e698b514ec7bb2779c83816471087ae594476beb63d77fc628222a09b773d",
+      "matches_review": true
+    },
+    {
+      "path": "src/infinigen2/shaders/base_materials/wood_grain.py",
+      "sha256": "085f0c60d10376584e296d9e3b4abfae8084c08b596d9cfffe08f4dc3fcbc058",
+      "matches_review": true
+    },
+    {
+      "path": "src/infinigen2/shaders/masks/edgewear.py",
+      "sha256": "f20c758b210746c650b939ee6af366f154e1735438a1eff87e236d3f7e7fae1e",
+      "matches_review": true
+    }
+  ],
+  "packages": [
+    {
+      "name": "python-fcl",
+      "version": "0.7.0.11",
+      "installed": true,
+      "files": [
+        {
+          "file": "python_fcl-0.7.0.11.dist-info/licenses/LICENSE",
+          "sha256": "54396e87dee4d29282d9664ef011d07f152609c51de51c95cf8cd53454dd752e"
+        },
+        {
+          "file": "python_fcl.libs/libccd-894a431f.so.2.0",
+          "sha256": "74cb915d8274fb3b3585c11d43f5668750aee871dec08ab311ed4125e26d57c8"
+        },
+        {
+          "file": "python_fcl.libs/libfcl-9f362718.so.0.7.0",
+          "sha256": "d538a28822f2c99becb0fc3100af8948af78c55b6b96801d66c2c470246b6540"
+        },
+        {
+          "file": "python_fcl.libs/liboctomap-18b406fe.so.1.9.8",
+          "sha256": "537dbe883c36949dfff90a58c92f5a826af5e2a8888bb32d5240f552e2880e2c"
+        },
+        {
+          "file": "python_fcl.libs/liboctomath-7b3fdef0.so.1.9.8",
+          "sha256": "51d9cef7905bdabb1bf0712563b14cdc415de97b46e1f3c66959a4ade9ff4ea3"
+        }
+      ]
+    },
+    {
+      "name": "bpy",
+      "version": "4.2.0",
+      "installed": true,
+      "files": [
+        {
+          "file": "bpy/4.2/datafiles/assets/LICENSE",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+        },
+        {
+          "file": "bpy/4.2/datafiles/studiolights/matcap/license.txt",
+          "sha256": "b611907587d18b7d2a2f7b81e6c0fe5048a5592f2086ec8678f25d682e4cc877"
+        },
+        {
+          "file": "bpy/4.2/datafiles/studiolights/world/license.txt",
+          "sha256": "739a085ad7bc7e044841cfa9790eacb4fcf9ba15e31d61fb54a954717b2608c1"
+        },
+        {
+          "file": "bpy/4.2/scripts/addons_core/cycles/license/Apache2-license.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "file": "bpy/4.2/scripts/addons_core/cycles/license/BSD-3-Clause-license.txt",
+          "sha256": "78176499683c1e601241d901486dfdebcd0d511826e67905dd54881f5dc1d7e3"
+        },
+        {
+          "file": "bpy/4.2/scripts/addons_core/cycles/license/MIT-license.txt",
+          "sha256": "7a91b4754c06385f87b319313871b064d4d9e0dc1570ca94928b09fe74ed03ee"
+        },
+        {
+          "file": "bpy/4.2/scripts/addons_core/cycles/license/SPDX-license-identifiers.txt",
+          "sha256": "b5f81f33f3424add5ed61be93c19e9a4caecc5ca12e50b9b0be4ceacc2832d92"
+        },
+        {
+          "file": "bpy/4.2/scripts/addons_core/cycles/license/Zlib-license.txt",
+          "sha256": "52a1da7db7828498bb11719974c41f875e310ea241c97c8e27af7cda21887c19"
+        },
+        {
+          "file": "bpy/4.2/scripts/addons_core/cycles/license/readme.txt",
+          "sha256": "5c2f5f1974b56d433fab60f9bf29de4d43b0b4c9eda40cfdcd0e3918993db49f"
+        },
+        {
+          "file": "bpy/lib/usd/hdx/resources/textures/StinsonBeach.hdr",
+          "sha256": "4897697c757edc524dc9b7bcc692e8e05a7f02dbede3e30d2291dc0831dece17"
+        },
+        {
+          "file": "bpy/lib/usd/hdx/resources/textures/StinsonBeach.tex",
+          "sha256": "b7f29695ce58ae27c5124f09f0a254b6326bfd51c6b615b1dd9fbae796800d00"
+        }
+      ]
+    },
+    {
+      "name": "Rtree",
+      "version": "1.4.1",
+      "installed": true,
+      "files": [
+        {
+          "file": "rtree-1.4.1.dist-info/licenses/LICENSE.txt",
+          "sha256": "2e3e6e756da9258484bdd0e81dcd57c9094a58ca23c37c79b14cc23eeb6b7b21"
+        }
+      ]
+    },
+    {
+      "name": "opencv-python",
+      "version": "4.11.0.86",
+      "installed": true,
+      "files": [
+        {
+          "file": "cv2/LICENSE-3RD-PARTY.txt",
+          "sha256": "4fc3c113d53e95da0f3c433655a67067b7310e53af31eb6d280e94cc6927a363"
+        },
+        {
+          "file": "cv2/LICENSE.txt",
+          "sha256": "09d719058e782ac7bc71ba21c944e1136cde2bb957c0e888121f0218d6b5f02c"
+        },
+        {
+          "file": "cv2/data/haarcascade_license_plate_rus_16stages.xml",
+          "sha256": "4d1c44bf7a1bc4e204fa25b046ed0acffd7f713cc13fe2958b6977125c60ddea"
+        },
+        {
+          "file": "opencv_python-4.11.0.86.dist-info/LICENSE-3RD-PARTY.txt",
+          "sha256": "4fc3c113d53e95da0f3c433655a67067b7310e53af31eb6d280e94cc6927a363"
+        },
+        {
+          "file": "opencv_python-4.11.0.86.dist-info/LICENSE.txt",
+          "sha256": "09d719058e782ac7bc71ba21c944e1136cde2bb957c0e888121f0218d6b5f02c"
+        }
+      ]
+    },
+    {
+      "name": "opencv-python-headless",
+      "version": null,
+      "installed": false,
+      "files": []
+    }
+  ],
+  "commercial_approval": false
+}
