@@ -1,0 +1,33 @@
+{
+  "stage": "PROD.01A",
+  "run": "PROD_01A_20261227_145529_1123",
+  "status": "FAIL",
+  "cases": [
+    {
+      "shape": "rectangle",
+      "seed": 3,
+      "status": "FAIL",
+      "exit_code": 1,
+      "error_type": "AssertionError",
+      "elapsed_sec": 105.06
+    },
+    {
+      "shape": "l",
+      "seed": 3,
+      "status": "FAIL",
+      "exit_code": 1,
+      "error_type": "AssertionError",
+      "elapsed_sec": 48.93
+    },
+    {
+      "shape": "u",
+      "seed": 3,
+      "status": "FAIL",
+      "exit_code": 1,
+      "error_type": "AssertionError",
+      "elapsed_sec": 106.88
+    }
+  ],
+  "visual_acceptance": "PENDING",
+  "commercial_license": "DEFERRED"
+}
