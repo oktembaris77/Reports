@@ -1,0 +1,33 @@
+{
+  "stage": "PROD.01B",
+  "patch": "HF1",
+  "scope": "counts_only",
+  "run": "PROD_01B_HF1_20261227_155343_2933",
+  "status": "PASS",
+  "cases": [
+    {
+      "test": "04_counts",
+      "status": "PASS",
+      "attempts": [
+        {
+          "seed": 3,
+          "status": "PASS"
+        }
+      ],
+      "actual": {
+        "sofa": 2,
+        "armchair": 1
+      },
+      "elapsed_sec": 104.69
+    }
+  ],
+  "diagnostics": [
+    {
+      "file": "counts_3.log",
+      "error_types": [],
+      "frames": []
+    }
+  ],
+  "visual_acceptance": "PENDING",
+  "commercial_license": "DEFERRED"
+}

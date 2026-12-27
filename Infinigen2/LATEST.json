@@ -1,188 +1,29 @@
 {
   "stage": "PROD.01B",
-  "run": "PROD_01B_20261227_153643_2358",
-  "status": "FAIL",
+  "patch": "HF1",
+  "scope": "counts_only",
+  "run": "PROD_01B_HF1_20261227_155343_2933",
+  "status": "PASS",
   "cases": [
     {
       "test": "04_counts",
-      "status": "FAIL",
+      "status": "PASS",
       "attempts": [
         {
           "seed": 3,
-          "status": "FAIL",
-          "reason": "generator_failed",
-          "count_conflicts": [
-            [
-              "sofa",
-              "2",
-              "1"
-            ],
-            [
-              "armchair",
-              "1",
-              "0"
-            ]
-          ]
-        },
-        {
-          "seed": 4,
-          "status": "FAIL",
-          "reason": "generator_failed",
-          "count_conflicts": [
-            [
-              "sofa",
-              "2",
-              "1"
-            ],
-            [
-              "armchair",
-              "1",
-              "0"
-            ]
-          ]
-        },
-        {
-          "seed": 5,
-          "status": "FAIL",
-          "reason": "generator_failed",
-          "count_conflicts": [
-            [
-              "sofa",
-              "2",
-              "1"
-            ],
-            [
-              "armchair",
-              "1",
-              "0"
-            ]
-          ]
+          "status": "PASS"
         }
       ],
-      "error_type": "AssertionError",
-      "assertion": "exact_counts_not_met",
-      "frames": [
-        {
-          "file": "run.py",
-          "line": 48,
-          "function": "<module>"
-        },
-        {
-          "file": "run.py",
-          "line": 32,
-          "function": "counts"
-        }
-      ],
-      "elapsed_sec": 93.6
-    },
-    {
-      "test": "05_custom",
-      "status": "PASS",
-      "custom_count": 1,
-      "elapsed_sec": 91.68
-    },
-    {
-      "test": "06_lock",
-      "status": "PASS",
-      "locked_id": "obj-000063",
-      "elapsed_sec": 201.96
-    },
-    {
-      "test": "07_adaptation",
-      "status": "PASS",
-      "attempts": [
-        {
-          "index": 0,
-          "exit_code": 1
-        },
-        {
-          "index": 1,
-          "exit_code": 1
-        },
-        {
-          "index": 2,
-          "exit_code": 1
-        },
-        {
-          "index": 3,
-          "exit_code": 0
-        }
-      ],
-      "locked_id": "obj-000063",
-      "elapsed_sec": 125.48
+      "actual": {
+        "sofa": 2,
+        "armchair": 1
+      },
+      "elapsed_sec": 104.69
     }
   ],
   "diagnostics": [
     {
-      "file": "locked.log",
-      "error_types": [],
-      "frames": []
-    },
-    {
-      "file": "counts_5.log",
-      "error_types": [],
-      "frames": []
-    },
-    {
-      "file": "source.log",
-      "error_types": [],
-      "frames": []
-    },
-    {
-      "file": "counts_4.log",
-      "error_types": [],
-      "frames": []
-    },
-    {
       "file": "counts_3.log",
-      "error_types": [],
-      "frames": []
-    },
-    {
-      "file": "04_counts_error.log",
-      "error_types": [
-        "AssertionError"
-      ],
-      "frames": [
-        {
-          "file": "run.py",
-          "line": 48,
-          "function": "<module>"
-        },
-        {
-          "file": "run.py",
-          "line": 32,
-          "function": "counts"
-        }
-      ]
-    },
-    {
-      "file": "custom.log",
-      "error_types": [],
-      "frames": []
-    },
-    {
-      "file": "adapted/attempt_02.log",
-      "error_types": [],
-      "frames": []
-    },
-    {
-      "file": "adapted/outline.log",
-      "error_types": [],
-      "frames": []
-    },
-    {
-      "file": "adapted/attempt_03.log",
-      "error_types": [],
-      "frames": []
-    },
-    {
-      "file": "adapted/attempt_01.log",
-      "error_types": [],
-      "frames": []
-    },
-    {
-      "file": "adapted/attempt_00.log",
       "error_types": [],
       "frames": []
     }
