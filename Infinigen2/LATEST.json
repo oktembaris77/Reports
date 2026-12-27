@@ -1,110 +1,190 @@
 {
-  "stage": "PROD.01A",
-  "patch": "HF3",
-  "run": "PROD_01A_HF3_20261227_152231_2061",
-  "status": "PASS",
+  "stage": "PROD.01B",
+  "run": "PROD_01B_20261227_153643_2358",
+  "status": "FAIL",
   "cases": [
     {
-      "shape": "rectangle",
-      "seed": 3,
-      "status": "PASS",
-      "exit_code": 0,
-      "physical_status": "PASS",
-      "categories": [
-        "camera",
-        "ceiling",
-        "coffee_table",
-        "decoration",
-        "floor",
-        "light",
-        "sofa",
-        "storage",
-        "structure",
-        "throw_pillow",
-        "tv",
-        "tv_stand",
-        "wall",
-        "window"
+      "test": "04_counts",
+      "status": "FAIL",
+      "attempts": [
+        {
+          "seed": 3,
+          "status": "FAIL",
+          "reason": "generator_failed",
+          "count_conflicts": [
+            [
+              "sofa",
+              "2",
+              "1"
+            ],
+            [
+              "armchair",
+              "1",
+              "0"
+            ]
+          ]
+        },
+        {
+          "seed": 4,
+          "status": "FAIL",
+          "reason": "generator_failed",
+          "count_conflicts": [
+            [
+              "sofa",
+              "2",
+              "1"
+            ],
+            [
+              "armchair",
+              "1",
+              "0"
+            ]
+          ]
+        },
+        {
+          "seed": 5,
+          "status": "FAIL",
+          "reason": "generator_failed",
+          "count_conflicts": [
+            [
+              "sofa",
+              "2",
+              "1"
+            ],
+            [
+              "armchair",
+              "1",
+              "0"
+            ]
+          ]
+        }
       ],
-      "object_count": 91,
-      "outline_extent_m": [
-        3.763,
-        5.762
+      "error_type": "AssertionError",
+      "assertion": "exact_counts_not_met",
+      "frames": [
+        {
+          "file": "run.py",
+          "line": 48,
+          "function": "<module>"
+        },
+        {
+          "file": "run.py",
+          "line": 32,
+          "function": "counts"
+        }
       ],
-      "generator_error_types": [],
-      "generator_traceback_frames": [],
-      "output_state": {
-        "scene.blend": true,
-        "metadata.json": true,
-        "layout.json": true
-      },
-      "elapsed_sec": 102.01
+      "elapsed_sec": 93.6
     },
     {
-      "shape": "l",
-      "seed": 3,
+      "test": "05_custom",
       "status": "PASS",
-      "exit_code": 0,
-      "physical_status": "PASS",
-      "categories": [
-        "camera",
-        "ceiling",
-        "coffee_table",
-        "decoration",
-        "floor",
-        "light",
-        "sofa",
-        "storage",
-        "structure",
-        "throw_pillow",
-        "wall",
-        "window"
-      ],
-      "object_count": 99,
-      "outline_extent_m": [
-        3.763,
-        5.762
-      ],
-      "generator_error_types": [],
-      "generator_traceback_frames": [],
-      "output_state": {
-        "scene.blend": true,
-        "metadata.json": true,
-        "layout.json": true
-      },
-      "elapsed_sec": 41.37
+      "custom_count": 1,
+      "elapsed_sec": 91.68
     },
     {
-      "shape": "u",
-      "seed": 3,
+      "test": "06_lock",
       "status": "PASS",
-      "exit_code": 0,
-      "physical_status": "PASS",
-      "categories": [
-        "camera",
-        "ceiling",
-        "decoration",
-        "floor",
-        "light",
-        "sofa",
-        "storage",
-        "structure",
-        "wall",
-        "window"
+      "locked_id": "obj-000063",
+      "elapsed_sec": 201.96
+    },
+    {
+      "test": "07_adaptation",
+      "status": "PASS",
+      "attempts": [
+        {
+          "index": 0,
+          "exit_code": 1
+        },
+        {
+          "index": 1,
+          "exit_code": 1
+        },
+        {
+          "index": 2,
+          "exit_code": 1
+        },
+        {
+          "index": 3,
+          "exit_code": 0
+        }
       ],
-      "object_count": 118,
-      "outline_extent_m": [
-        3.763,
-        5.762
+      "locked_id": "obj-000063",
+      "elapsed_sec": 125.48
+    }
+  ],
+  "diagnostics": [
+    {
+      "file": "locked.log",
+      "error_types": [],
+      "frames": []
+    },
+    {
+      "file": "counts_5.log",
+      "error_types": [],
+      "frames": []
+    },
+    {
+      "file": "source.log",
+      "error_types": [],
+      "frames": []
+    },
+    {
+      "file": "counts_4.log",
+      "error_types": [],
+      "frames": []
+    },
+    {
+      "file": "counts_3.log",
+      "error_types": [],
+      "frames": []
+    },
+    {
+      "file": "04_counts_error.log",
+      "error_types": [
+        "AssertionError"
       ],
-      "generator_error_types": [],
-      "generator_traceback_frames": [],
-      "output_state": {
-        "scene.blend": true,
-        "metadata.json": true,
-        "layout.json": true
-      },
-      "elapsed_sec": 95.34
+      "frames": [
+        {
+          "file": "run.py",
+          "line": 48,
+          "function": "<module>"
+        },
+        {
+          "file": "run.py",
+          "line": 32,
+          "function": "counts"
+        }
+      ]
+    },
+    {
+      "file": "custom.log",
+      "error_types": [],
+      "frames": []
+    },
+    {
+      "file": "adapted/attempt_02.log",
+      "error_types": [],
+      "frames": []
+    },
+    {
+      "file": "adapted/outline.log",
+      "error_types": [],
+      "frames": []
+    },
+    {
+      "file": "adapted/attempt_03.log",
+      "error_types": [],
+      "frames": []
+    },
+    {
+      "file": "adapted/attempt_01.log",
+      "error_types": [],
+      "frames": []
+    },
+    {
+      "file": "adapted/attempt_00.log",
+      "error_types": [],
+      "frames": []
     }
   ],
   "visual_acceptance": "PENDING",
