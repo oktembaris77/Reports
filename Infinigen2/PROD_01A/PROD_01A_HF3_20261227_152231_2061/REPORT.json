@@ -1,0 +1,112 @@
+{
+  "stage": "PROD.01A",
+  "patch": "HF3",
+  "run": "PROD_01A_HF3_20261227_152231_2061",
+  "status": "PASS",
+  "cases": [
+    {
+      "shape": "rectangle",
+      "seed": 3,
+      "status": "PASS",
+      "exit_code": 0,
+      "physical_status": "PASS",
+      "categories": [
+        "camera",
+        "ceiling",
+        "coffee_table",
+        "decoration",
+        "floor",
+        "light",
+        "sofa",
+        "storage",
+        "structure",
+        "throw_pillow",
+        "tv",
+        "tv_stand",
+        "wall",
+        "window"
+      ],
+      "object_count": 91,
+      "outline_extent_m": [
+        3.763,
+        5.762
+      ],
+      "generator_error_types": [],
+      "generator_traceback_frames": [],
+      "output_state": {
+        "scene.blend": true,
+        "metadata.json": true,
+        "layout.json": true
+      },
+      "elapsed_sec": 102.01
+    },
+    {
+      "shape": "l",
+      "seed": 3,
+      "status": "PASS",
+      "exit_code": 0,
+      "physical_status": "PASS",
+      "categories": [
+        "camera",
+        "ceiling",
+        "coffee_table",
+        "decoration",
+        "floor",
+        "light",
+        "sofa",
+        "storage",
+        "structure",
+        "throw_pillow",
+        "wall",
+        "window"
+      ],
+      "object_count": 99,
+      "outline_extent_m": [
+        3.763,
+        5.762
+      ],
+      "generator_error_types": [],
+      "generator_traceback_frames": [],
+      "output_state": {
+        "scene.blend": true,
+        "metadata.json": true,
+        "layout.json": true
+      },
+      "elapsed_sec": 41.37
+    },
+    {
+      "shape": "u",
+      "seed": 3,
+      "status": "PASS",
+      "exit_code": 0,
+      "physical_status": "PASS",
+      "categories": [
+        "camera",
+        "ceiling",
+        "decoration",
+        "floor",
+        "light",
+        "sofa",
+        "storage",
+        "structure",
+        "wall",
+        "window"
+      ],
+      "object_count": 118,
+      "outline_extent_m": [
+        3.763,
+        5.762
+      ],
+      "generator_error_types": [],
+      "generator_traceback_frames": [],
+      "output_state": {
+        "scene.blend": true,
+        "metadata.json": true,
+        "layout.json": true
+      },
+      "elapsed_sec": 95.34
+    }
+  ],
+  "visual_acceptance": "PENDING",
+  "commercial_license": "DEFERRED"
+}
