@@ -1,0 +1,14 @@
+test_collider (test_requirements.TestRequirements.test_collider) ... ok
+test_duplicate (test_requirements.TestRequirements.test_duplicate) ... ok
+test_exact (test_requirements.TestRequirements.test_exact) ... ok
+test_extension (test_requirements.TestRequirements.test_extension) ... ok
+test_invalid (test_requirements.TestRequirements.test_invalid) ... ok
+test_missing (test_requirements.TestRequirements.test_missing) ... ok
+test_other_rooms (test_requirements.TestRequirements.test_other_rooms) ... ok
+test_slots (test_requirements.TestRequirements.test_slots) ... ok
+test_zero (test_requirements.TestRequirements.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.003s
+
+OK
