@@ -1,8 +1,6 @@
 {
-  "stage": "HF3.7G.1",
-  "unit_exit": 0,
-  "blender_tested": false,
-  "integrated": false,
-  "run": "HF3_7G_1_20261227_200119",
-  "report_path": "Infinigen2/PROD_01B/HF3_7G_1_20261227_200119"
+  "stage": "PROD_01B_HF3_7G_DEV",
+  "status": "PARTIAL",
+  "run": "HF3_7G_DEV_20261227_205500",
+  "report_path": "Infinigen2/PROD_01B/HF3_7G_DEV_20261227_205500"
 }
