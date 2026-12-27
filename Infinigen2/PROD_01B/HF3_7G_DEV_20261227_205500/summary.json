@@ -1,0 +1,23 @@
+{
+  "stage": "PROD_01B_HF3_7G_DEV",
+  "status": "PARTIAL",
+  "source_commit": "31c5cffe",
+  "source_dirty": true,
+  "focused_tests": {
+    "passed": 42,
+    "failed": 0
+  },
+  "completed_checks": [
+    "native categories",
+    "prebuilt geometry six room types",
+    "livingroom bedroom office exact count examples",
+    "storage backtracking"
+  ],
+  "open": [
+    "other room count integration",
+    "all movable groups joint optimization",
+    "remaining roadmap acceptance"
+  ],
+  "full_suite": "interrupted after source changed; no PASS",
+  "software_eevee_tests": 2
+}
