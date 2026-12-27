@@ -1,0 +1,44 @@
+[
+  {
+    "seed": 9,
+    "exit_code": 0,
+    "failed_rules": [],
+    "status": "CANDIDATE",
+    "score": 83.75
+  },
+  {
+    "seed": 10,
+    "exit_code": 0,
+    "failed_rules": [],
+    "status": "REJECTED",
+    "reason": "count mismatch {\"sofa\": {\"actual\": 1, \"requested\": 2}}"
+  },
+  {
+    "seed": 11,
+    "exit_code": 0,
+    "failed_rules": [],
+    "status": "REJECTED",
+    "reason": "incomparable quality coverage"
+  },
+  {
+    "seed": 12,
+    "exit_code": 0,
+    "failed_rules": [],
+    "status": "REJECTED",
+    "reason": "count mismatch {\"sofa\": {\"actual\": 1, \"requested\": 2}, \"tv\": {\"actual\": 0, \"requested\": 1}}"
+  },
+  {
+    "seed": 13,
+    "exit_code": 0,
+    "failed_rules": [],
+    "status": "REJECTED",
+    "reason": "incomparable quality coverage"
+  },
+  {
+    "seed": 14,
+    "exit_code": 0,
+    "failed_rules": [],
+    "status": "REJECTED",
+    "reason": "count mismatch {\"sofa\": {\"actual\": 1, \"requested\": 2}}"
+  }
+]

@@ -1,0 +1,3194 @@
+{
+  "schema_version": 1,
+  "seed": "0xe",
+  "frame": 0,
+  "coordinate_system": {
+    "up": "+Z",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "room": {
+    "boundary_rings": [
+      [
+        [
+          0.05,
+          0.05
+        ],
+        [
+          3.7004355907440187,
+          0.05
+        ],
+        [
+          3.7004355907440187,
+          4.270969104766846
+        ],
+        [
+          0.05,
+          4.270969104766846
+        ]
+      ]
+    ],
+    "dimensions_meters": [
+      3.7504355907440186,
+      4.320969104766846,
+      2.720470428466797
+    ],
+    "floor_elevation_meters": -0.004999999888241291,
+    "wall_segments": [
+      {
+        "wall": 0,
+        "start": [
+          0.05,
+          4.270969104766846
+        ],
+        "end": [
+          0.05,
+          0.04999999999999982
+        ],
+        "length": 4.220969104766846
+      },
+      {
+        "wall": 1,
+        "start": [
+          0.05,
+          0.05
+        ],
+        "end": [
+          3.7004355907440187,
+          0.05
+        ],
+        "length": 3.650435590744019
+      },
+      {
+        "wall": 2,
+        "start": [
+          3.7004355907440187,
+          4.270969104766846
+        ],
+        "end": [
+          0.04999999999999982,
+          4.270969104766846
+        ],
+        "length": 3.650435590744019
+      },
+      {
+        "wall": 3,
+        "start": [
+          3.7004355907440187,
+          0.05
+        ],
+        "end": [
+          3.7004355907440187,
+          4.270969104766846
+        ],
+        "length": 4.220969104766846
+      }
+    ],
+    "wall_instance_ids": [
+      "obj-000039",
+      "obj-000040",
+      "obj-000041",
+      "obj-000042"
+    ],
+    "openings": [
+      {
+        "kind": "window",
+        "instance_id": "obj-000003"
+      },
+      {
+        "kind": "window",
+        "instance_id": "obj-000004"
+      },
+      {
+        "kind": "window",
+        "instance_id": "obj-000005"
+      },
+      {
+        "kind": "window",
+        "instance_id": "obj-000006"
+      }
+    ]
+  },
+  "objects": [
+    {
+      "instance_id": "obj-000001",
+      "object_name": "Camera",
+      "category": "camera",
+      "is_collider": false,
+      "collider_only": false,
+      "object_type": "CAMERA",
+      "locked": false,
+      "location_meters": [
+        0.3750435709953308,
+        0.360080748796463,
+        1.600000023841858
+      ],
+      "rotation_euler_rad": [
+        1.419876217842102,
+        6.574069288944884e-08,
+        -0.6069369912147522
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        0.9999999403953552
+      ],
+      "local_bbox_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000002",
+      "object_name": "alias",
+      "category": "structure",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        1.8652178049087524,
+        2.150484561920166,
+        2.725470542907715
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.16435812413692474,
+        -0.16435812413692474,
+        -0.09050249308347702
+      ],
+      "local_bbox_max": [
+        0.16435812413692474,
+        0.16435812413692474,
+        0.0
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000003",
+      "object_name": "alias_1",
+      "category": "window",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        1.3390662670135498,
+        -0.0433640219271183,
+        0.4105479419231415
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        1.5707961320877075
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0
+      ],
+      "local_bbox_min": [
+        -1.0058283805847168e-07,
+        -0.9126089215278625,
+        1.1920928955078125e-07
+      ],
+      "local_bbox_max": [
+        0.11025246977806091,
+        0.9126089215278625,
+        1.9043291807174683
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000004",
+      "object_name": "alias_2",
+      "category": "window",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        3.7924304008483887,
+        1.1052888631820679,
+        0.2861189842224121
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -3.141592502593994
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -1.0058283805847168e-07,
+        -0.9126089215278625,
+        1.1920928955078125e-07
+      ],
+      "local_bbox_max": [
+        0.11025246977806091,
+        0.9126089215278625,
+        1.9043291807174683
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000005",
+      "object_name": "alias_3",
+      "category": "window",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        2.4174463748931885,
+        4.369056224822998,
+        0.38527733087539673
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        0.0,
+        -1.5707961320877075
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0
+      ],
+      "local_bbox_min": [
+        -1.0058283805847168e-07,
+        -0.9126089215278625,
+        1.1920928955078125e-07
+      ],
+      "local_bbox_max": [
+        0.11025246977806091,
+        0.9126089215278625,
+        1.9043291807174683
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000006",
+      "object_name": "alias_4",
+      "category": "window",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        -0.045135121792554855,
+        2.903140068054199,
+        0.3064860701560974
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -1.0058283805847168e-07,
+        -0.9126089215278625,
+        1.1920928955078125e-07
+      ],
+      "local_bbox_max": [
+        0.11025246977806091,
+        0.9126089215278625,
+        1.9043291807174683
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000007",
+      "object_name": "bowl.001",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        1.9779329299926758,
+        2.56193208694458,
+        0.483934611082077
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        1.6439118385314941
+      ],
+      "scale": [
+        0.9999998807907104,
+        0.9999998807907104,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.0714723989367485,
+        -0.0714723989367485,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.0714723989367485,
+        0.0714723989367485,
+        0.04118314012885094
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000008",
+      "object_name": "bowl.003",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        3.3942060470581055,
+        3.468984603881836,
+        0.8844178915023804
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -2.928271532058716
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.0714723989367485,
+        -0.0714723989367485,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.0714723989367485,
+        0.0714723989367485,
+        0.04118314012885094
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000009",
+      "object_name": "bowl.004",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.34044867753982544,
+        0.7853118777275085,
+        0.028652718290686607
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        2.9164505004882812
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.0714723989367485,
+        -0.0714723989367485,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.0714723989367485,
+        0.0714723989367485,
+        0.04118314012885094
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000010",
+      "object_name": "bowl.005",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        3.4751105308532715,
+        2.797433853149414,
+        0.6881188154220581
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -3.0020933151245117
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.0714723989367485,
+        -0.0714723989367485,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.0714723989367485,
+        0.0714723989367485,
+        0.04118314012885094
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000011",
+      "object_name": "bowl.006",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        3.4924373626708984,
+        2.4915008544921875,
+        0.6881187558174133
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -3.0669305324554443
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.0714723989367485,
+        -0.0714723989367485,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.0714723989367485,
+        0.0714723989367485,
+        0.04118314012885094
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000012",
+      "object_name": "bowl.007",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        3.411025047302246,
+        2.719313144683838,
+        1.0807170867919922
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -3.1353957653045654
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.0714723989367485,
+        -0.0714723989367485,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.0714723989367485,
+        0.0714723989367485,
+        0.04118314012885094
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000013",
+      "object_name": "cube_effect_none.006",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        1.8201237916946411,
+        0.22151003777980804,
+        0.07350295782089233
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        2.2054495811462402
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.07477129250764847,
+        -0.06726355105638504,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.07477129250764847,
+        0.06726355105638504,
+        0.20898358523845673
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000014",
+      "object_name": "cutout_spaced_instances.001",
+      "category": "structure",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        0.4264572262763977,
+        -0.04999999701976776,
+        0.41054803133010864
+      ],
+      "local_bbox_max": [
+        2.2516751289367676,
+        0.04540319740772247,
+        2.3148772716522217
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000015",
+      "object_name": "cutout_spaced_instances.002",
+      "category": "structure",
+      "is_collider": false,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        0.0009999803733080626,
+        -0.05000000447034836,
+        -0.029000001028180122
+      ],
+      "local_bbox_max": [
+        3.7494356632232666,
+        0.05000000447034836,
+        2.7494704723358154
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000016",
+      "object_name": "cutout_spaced_instances.004",
+      "category": "structure",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        3.706725597381592,
+        0.1926799863576889,
+        0.28611910343170166
+      ],
+      "local_bbox_max": [
+        3.800435781478882,
+        2.017897844314575,
+        2.190448045730591
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000017",
+      "object_name": "cutout_spaced_instances.005",
+      "category": "structure",
+      "is_collider": false,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        3.7004354000091553,
+        0.0009999729227274656,
+        -0.029000073671340942
+      ],
+      "local_bbox_max": [
+        3.800435781478882,
+        4.319969177246094,
+        2.7494707107543945
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000018",
+      "object_name": "cutout_spaced_instances.007",
+      "category": "structure",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        1.5048375129699707,
+        4.2785325050354,
+        0.3852774202823639
+      ],
+      "local_bbox_max": [
+        3.3300552368164062,
+        4.370968818664551,
+        2.2896065711975098
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000019",
+      "object_name": "cutout_spaced_instances.008",
+      "category": "structure",
+      "is_collider": false,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        0.000999928219243884,
+        4.270968437194824,
+        -0.02900002710521221
+      ],
+      "local_bbox_max": [
+        3.7494356632232666,
+        4.370968818664551,
+        2.7494707107543945
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000020",
+      "object_name": "cutout_spaced_instances.010",
+      "category": "structure",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.04999999701976776,
+        1.9905312061309814,
+        0.30648618936538696
+      ],
+      "local_bbox_max": [
+        0.04142732918262482,
+        3.815749168395996,
+        2.2108154296875
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000021",
+      "object_name": "cutout_spaced_instances.011",
+      "category": "structure",
+      "is_collider": false,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.05000000074505806,
+        0.000999928219243884,
+        -0.02900003269314766
+      ],
+      "local_bbox_max": [
+        0.05000000447034836,
+        4.319969654083252,
+        2.7494707107543945
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000022",
+      "object_name": "cutout_trim",
+      "category": "structure",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        0.04999999701976776,
+        1.9417668581008911,
+        0.2577219307422638
+      ],
+      "local_bbox_max": [
+        0.07431699335575104,
+        3.864513635635376,
+        2.259579658508301
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000023",
+      "object_name": "cylinder_effect_bevel.001",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        2.1688733100891113,
+        1.957663893699646,
+        0.483934611082077
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.8901616334915161
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.05255826935172081,
+        -0.0803227350115776,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05255826935172081,
+        0.0803227350115776,
+        0.10772240161895752
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000024",
+      "object_name": "cylinder_effect_bevel.003",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        3.455874443054199,
+        3.0464015007019043,
+        1.0807170867919922
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -3.095149517059326
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.05255826935172081,
+        -0.0803227350115776,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05255826935172081,
+        0.0803227350115776,
+        0.10772240161895752
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000025",
+      "object_name": "cylinder_effect_bevel.004",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.2118506133556366,
+        0.979326605796814,
+        1.2111440896987915
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.011556076817214489
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.05255826935172081,
+        -0.0803227350115776,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05255826935172081,
+        0.0803227350115776,
+        0.10772240161895752
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000026",
+      "object_name": "cylinder_effect_bevel.005",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        1.3639206886291504,
+        0.2450343817472458,
+        0.07350295782089233
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        2.1805410385131836
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.05255826935172081,
+        -0.0803227350115776,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05255826935172081,
+        0.0803227350115776,
+        0.10772240161895752
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000027",
+      "object_name": "cylinder_effect_bevel.006",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        1.1240153312683105,
+        0.21664950251579285,
+        0.07350295782089233
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        2.212566614151001
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.05255826935172081,
+        -0.0803227350115776,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05255826935172081,
+        0.0803227350115776,
+        0.10772240161895752
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000028",
+      "object_name": "cylinder_effect_bevel.007",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        3.513305187225342,
+        3.2775511741638184,
+        1.0807169675827026
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -3.1187210083007812
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.05255826935172081,
+        -0.0803227350115776,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05255826935172081,
+        0.0803227350115776,
+        0.10772240161895752
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000029",
+      "object_name": "cylinder_effect_bevel.013",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        3.5165088176727295,
+        2.2844672203063965,
+        0.49181967973709106
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -3.118736982345581
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.05255826935172081,
+        -0.0803227350115776,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05255826935172081,
+        0.0803227350115776,
+        0.10772240161895752
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000030",
+      "object_name": "cylinder_effect_bevel.014",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        3.4984068870544434,
+        2.462773084640503,
+        0.49181967973709106
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -3.0027599334716797
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.05255826935172081,
+        -0.0803227350115776,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05255826935172081,
+        0.0803227350115776,
+        0.10772240161895752
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000031",
+      "object_name": "cylinder_effect_bevel.015",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        3.39730167388916,
+        2.3785133361816406,
+        0.49181967973709106
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -3.105656385421753
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.05255826935172081,
+        -0.0803227350115776,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05255826935172081,
+        0.0803227350115776,
+        0.10772240161895752
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000032",
+      "object_name": "cylinder_effect_bevel.016",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.18194198608398438,
+        1.3358585834503174,
+        0.02800731360912323
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        1.8823922872543335
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.05255826935172081,
+        -0.0803227350115776,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05255826935172081,
+        0.0803227350115776,
+        0.10772240161895752
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000033",
+      "object_name": "cylinder_effect_bevel.017",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        3.364535331726074,
+        3.2713193893432617,
+        1.0807170867919922
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -3.0733020305633545
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.05255826935172081,
+        -0.0803227350115776,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05255826935172081,
+        0.0803227350115776,
+        0.10772240161895752
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000034",
+      "object_name": "cylinder_effect_none.004",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.9001374244689941,
+        0.29514023661613464,
+        0.07350295782089233
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        1.844380259513855
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.07455506175756454,
+        -0.06236593425273895,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.07455506175756454,
+        0.0628616139292717,
+        0.2262108325958252
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000035",
+      "object_name": "cylinder_effect_screw_ring.003",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        1.4418799877166748,
+        3.3605809211730957,
+        0.1529664397239685
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        0.0,
+        -0.9039958715438843
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.04909287393093109,
+        0.0,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05474087595939636,
+        0.04816213995218277,
+        0.07398182153701782
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000036",
+      "object_name": "cylinder_effect_screw_ring.005",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        2.419663906097412,
+        3.246096134185791,
+        0.6186087131500244
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        0.0,
+        -1.5102368593215942
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.04909287393093109,
+        0.0,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05474087595939636,
+        0.04816213995218277,
+        0.07398182153701782
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000037",
+      "object_name": "house_ceiling",
+      "category": "structure",
+      "is_collider": false,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        0.0,
+        0.0,
+        2.725470542907715
+      ],
+      "local_bbox_max": [
+        3.7504355907440186,
+        4.320969104766846,
+        2.825470447540283
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000038",
+      "object_name": "light_ceiling_light.001",
+      "category": "light",
+      "is_collider": false,
+      "collider_only": false,
+      "object_type": "LIGHT",
+      "locked": false,
+      "location_meters": [
+        1.8652178049087524,
+        2.150484561920166,
+        2.6954705715179443
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000039",
+      "object_name": "mesh_from_corners",
+      "category": "wall",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        1.8752199411392212,
+        0.05000000074505806,
+        1.3602349758148193
+      ],
+      "rotation_euler_rad": [
+        -1.9626157052021065e-17,
+        4.479746851249189e-10,
+        1.5707963705062866
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -8.55082973316712e-08,
+        -1.8742200136184692,
+        -1.389235019683838
+      ],
+      "local_bbox_max": [
+        8.60775486444254e-08,
+        1.8742198944091797,
+        1.389235019683838
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000040",
+      "object_name": "mesh_from_corners.001",
+      "category": "wall",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        3.7004356384277344,
+        2.160485029220581,
+        1.3602350950241089
+      ],
+      "rotation_euler_rad": [
+        1.0423663354686141e-07,
+        -2.1534314953441935e-07,
+        3.141592502593994
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -6.252354864955123e-07,
+        -2.15948486328125,
+        -1.3892353773117065
+      ],
+      "local_bbox_max": [
+        7.446273571076745e-07,
+        2.159485101699829,
+        1.3892351388931274
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000041",
+      "object_name": "mesh_from_corners.002",
+      "category": "wall",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        1.8752156496047974,
+        4.270968437194824,
+        1.3602349758148193
+      ],
+      "rotation_euler_rad": [
+        5.0242962053173926e-15,
+        1.0559968188772473e-07,
+        -1.5707963705062866
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -6.874635118947481e-07,
+        -1.8742198944091797,
+        -1.389235019683838
+      ],
+      "local_bbox_max": [
+        -1.301825136579282e-07,
+        1.8742200136184692,
+        1.389235019683838
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000042",
+      "object_name": "mesh_from_corners.003",
+      "category": "wall",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.05000000447034836,
+        2.1604843139648438,
+        1.3602350950241089
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -3.725290298461914e-09,
+        -2.159485101699829,
+        -1.3892351388931274
+      ],
+      "local_bbox_max": [
+        0.0,
+        2.159485101699829,
+        1.3892351388931274
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000043",
+      "object_name": "monitor",
+      "category": "tv",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        1.3493375778198242,
+        0.365332692861557,
+        0.5726392269134521
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        1.5707961320877075
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.19650855660438538,
+        -0.8479423522949219,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.10717988014221191,
+        0.8479423522949219,
+        1.014623761177063
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000044",
+      "object_name": "plant_pot",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        2.81994366645813,
+        0.5310254693031311,
+        -0.0029999997932463884
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        1.5707961320877075
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.4601575434207916,
+        -0.45352885127067566,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.4683590531349182,
+        0.393489807844162,
+        0.8750225305557251
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000045",
+      "object_name": "room_ceiling.00",
+      "category": "ceiling",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        0.0,
+        0.0,
+        2.725470542907715
+      ],
+      "local_bbox_max": [
+        3.7504355907440186,
+        4.320969104766846,
+        2.725470542907715
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000046",
+      "object_name": "room_floor.00",
+      "category": "floor",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        0.0,
+        0.0,
+        -0.004999999888241291
+      ],
+      "local_bbox_max": [
+        3.7504355907440186,
+        4.320969104766846,
+        -0.004999999888241291
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000047",
+      "object_name": "rug.001",
+      "category": "rug",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        2.0209193229675293,
+        2.301642656326294,
+        0.0010000000474974513
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -1.0098639726638794,
+        -0.8968081474304199,
+        0.0
+      ],
+      "local_bbox_max": [
+        1.0098639726638794,
+        0.8968081474304199,
+        0.016959693282842636
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000048",
+      "object_name": "sky_sun_lamp",
+      "category": "light",
+      "is_collider": false,
+      "collider_only": false,
+      "object_type": "LIGHT",
+      "locked": false,
+      "location_meters": [
+        0.0,
+        0.0,
+        25.0
+      ],
+      "rotation_euler_rad": [
+        0.7047832012176514,
+        -4.770278039245568e-08,
+        1.8685814142227173
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000049",
+      "object_name": "sofa.001",
+      "category": "sofa",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        1.9180177450180054,
+        4.1656174659729,
+        0.0
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -1.5798195600509644
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        0.0,
+        -0.6421894431114197,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.9799724817276001,
+        0.6421894431114197,
+        0.9421817064285278
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000050",
+      "object_name": "storage_cell_shelf",
+      "category": "tv_stand",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        2.2969539165496826,
+        0.10265156626701355,
+        0.0
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        1.5707961320877075
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.4360334277153015,
+        1.8952326774597168,
+        0.5706392526626587
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000051",
+      "object_name": "storage_cell_shelf.001",
+      "category": "storage",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        3.6025609970092773,
+        3.6294028759002686,
+        0.0
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        3.141592502593994
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.38536083698272705,
+        1.4740663766860962,
+        1.2759623527526855
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000052",
+      "object_name": "storage_cell_shelf.002",
+      "category": "storage",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.11000166088342667,
+        0.5209327936172485,
+        0.0
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.01184438169002533,
+        0.0,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.30354031920433044,
+        1.2240906953811646,
+        1.4863829612731934
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000053",
+      "object_name": "table_dining_circular.001",
+      "category": "coffee_table",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        2.005988597869873,
+        2.203258514404297,
+        0.009999999776482582
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.4176645874977112,
+        -0.4176645874977112,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.4176645874977112,
+        0.4176645874977112,
+        0.47193461656570435
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000054",
+      "object_name": "torus_effect_fractal_jitter.001",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        2.020301580429077,
+        1.8704493045806885,
+        0.483934611082077
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        2.2838268280029297
+      ],
+      "scale": [
+        0.9999998807907104,
+        0.9999998807907104,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.05654352530837059,
+        -0.06797146797180176,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05748729407787323,
+        0.06746410578489304,
+        0.04145258665084839
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000055",
+      "object_name": "torus_effect_fractal_jitter.002",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        2.311880588531494,
+        2.4821701049804688,
+        0.483934611082077
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.7842187881469727
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.05654352530837059,
+        -0.06797146797180176,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05748729407787323,
+        0.06746410578489304,
+        0.04145258665084839
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000056",
+      "object_name": "torus_effect_fractal_jitter.004",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        2.281611680984497,
+        0.3704107403755188,
+        0.5726392269134521
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        2.6521482467651367
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.05654352530837059,
+        -0.06797146797180176,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05748729407787323,
+        0.06746410578489304,
+        0.04145258665084839
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000057",
+      "object_name": "torus_effect_fractal_jitter.005",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        3.380740165710449,
+        2.619173049926758,
+        0.295520544052124
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -2.934458017349243
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.05654352530837059,
+        -0.06797146797180176,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05748729407787323,
+        0.06746410578489304,
+        0.04145258665084839
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000058",
+      "object_name": "torus_effect_fractal_jitter.013",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        3.4049999713897705,
+        3.3280386924743652,
+        0.8844178318977356
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -3.1330111026763916
+      ],
+      "scale": [
+        0.9999998807907104,
+        0.9999998807907104,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.05654352530837059,
+        -0.06797146797180176,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05748729407787323,
+        0.06746410578489304,
+        0.04145258665084839
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000059",
+      "object_name": "torus_effect_taper.004",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        1.675690770149231,
+        3.6631996631622314,
+        0.4802384674549103
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        0.0,
+        -0.40757593512535095
+      ],
+      "scale": [
+        1.0000001192092896,
+        1.0000001192092896,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.1301582306623459,
+        -0.059314094483852386,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.13047605752944946,
+        0.059314094483852386,
+        0.05641220882534981
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000060",
+      "object_name": "uv_sphere_effect_bevel.001",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        1.2946858406066895,
+        3.3162424564361572,
+        0.6186087131500244
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        0.0,
+        -0.13647399842739105
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.04037204757332802,
+        -0.05137346312403679,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.04037204757332802,
+        0.05137346312403679,
+        0.10656969994306564
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000061",
+      "object_name": "uv_sphere_effect_bevel.003",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        1.5727699995040894,
+        3.22872257232666,
+        0.4482276737689972
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        0.0,
+        -1.1540180444717407
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.04037204757332802,
+        -0.05137346312403679,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.04037204757332802,
+        0.05137346312403679,
+        0.10656969994306564
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000062",
+      "object_name": "uv_sphere_effect_twist.002",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        2.46142578125,
+        3.424421548843384,
+        0.6186087131500244
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        0.0,
+        -1.464835524559021
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.06153952330350876,
+        -0.07536706328392029,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.06153952330350876,
+        0.07536706328392029,
+        0.14905884861946106
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000063",
+      "object_name": "vase.004",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        2.167768955230713,
+        2.3571648597717285,
+        0.483934611082077
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.870157778263092
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.050277210772037506,
+        -0.0502762608230114,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05024925246834755,
+        0.05025210604071617,
+        0.0715012326836586
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000064",
+      "object_name": "vase.005",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        1.876065969467163,
+        1.8869880437850952,
+        0.483934611082077
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        1.0844156742095947
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.050277210772037506,
+        -0.0502762608230114,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05024925246834755,
+        0.05025210604071617,
+        0.0715012326836586
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000065",
+      "object_name": "vase.006",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        2.2530651092529297,
+        2.028211832046509,
+        0.483934611082077
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        2.767399787902832
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.050277210772037506,
+        -0.0502762608230114,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05024925246834755,
+        0.05025210604071617,
+        0.0715012326836586
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000066",
+      "object_name": "vase.007",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        2.0781562328338623,
+        0.24437184631824493,
+        0.5726392269134521
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        2.504443645477295
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.050277210772037506,
+        -0.0502762608230114,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05024925246834755,
+        0.05025210604071617,
+        0.0715012326836586
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000067",
+      "object_name": "vase.008",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.8731108903884888,
+        0.3059150278568268,
+        0.5726392269134521
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -2.8167617321014404
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.050277210772037506,
+        -0.0502762608230114,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05024925246834755,
+        0.05025210604071617,
+        0.0715012326836586
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000068",
+      "object_name": "vase.009",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.6335498094558716,
+        0.17397402226924896,
+        0.5726392269134521
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        2.8272557258605957
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.050277210772037506,
+        -0.0502762608230114,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05024925246834755,
+        0.05025210604071617,
+        0.0715012326836586
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000069",
+      "object_name": "vase.010",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.3648920953273773,
+        1.4123344421386719,
+        1.4883829355239868
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        3.1247365474700928
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.050277210772037506,
+        -0.0502762608230114,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05024925246834755,
+        0.05025210604071617,
+        0.0715012326836586
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000070",
+      "object_name": "vase.011",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.3421943485736847,
+        0.7224299907684326,
+        1.4883829355239868
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        2.3713083267211914
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.04606448858976364,
+        -0.04606448858976364,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.04606448858976364,
+        0.04606448858976364,
+        0.10640982538461685
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000071",
+      "object_name": "vase.012",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.19004479050636292,
+        0.6442824602127075,
+        1.4883830547332764
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        2.5619378089904785
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.04606448858976364,
+        -0.04606448858976364,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.04606448858976364,
+        0.04606448858976364,
+        0.10640982538461685
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000072",
+      "object_name": "vase.013",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.21588468551635742,
+        1.6313788890838623,
+        1.4883829355239868
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        1.9762378931045532
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.04606448858976364,
+        -0.04606448858976364,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.04606448858976364,
+        0.04606448858976364,
+        0.10640982538461685
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000073",
+      "object_name": "vase.014",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.15052349865436554,
+        0.7453539371490479,
+        1.4883829355239868
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        1.724924921989441
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.046728767454624176,
+        -0.046728767454624176,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.04672878235578537,
+        0.04672877490520477,
+        0.09508071094751358
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000074",
+      "object_name": "vase.015",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.2168700397014618,
+        1.0397285223007202,
+        0.3380536735057831
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        2.4978742599487305
+      ],
+      "scale": [
+        0.9999998807907104,
+        0.9999998807907104,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.04606448858976364,
+        -0.04606448858976364,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.04606448858976364,
+        0.04606448858976364,
+        0.10640982538461685
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000075",
+      "object_name": "vase.016",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.32470786571502686,
+        1.0104634761810303,
+        0.02837035059928894
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -2.7039260864257812
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.04606448858976364,
+        -0.04606448858976364,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.04606448858976364,
+        0.04606448858976364,
+        0.10640982538461685
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000076",
+      "object_name": "vase.017",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        3.4045355319976807,
+        2.454751491546631,
+        0.29552051424980164
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -3.0931529998779297
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.050277210772037506,
+        -0.0502762608230114,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05024925246834755,
+        0.05025210604071617,
+        0.0715012326836586
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000077",
+      "object_name": "vase.018",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.3748210370540619,
+        0.912999153137207,
+        0.028652720153331757
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.45322385430336
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.04606448858976364,
+        -0.04606448858976364,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.04606448858976364,
+        0.04606448858976364,
+        0.10640982538461685
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000078",
+      "object_name": "vase.020",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        3.43511962890625,
+        2.806684732437134,
+        0.8844178915023804
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -3.0010836124420166
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.050277210772037506,
+        -0.0502762608230114,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05024925246834755,
+        0.05025210604071617,
+        0.0715012326836586
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000079",
+      "object_name": "vase.022",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        3.3639419078826904,
+        2.803788900375366,
+        0.49181967973709106
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -3.045149087905884
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.050277210772037506,
+        -0.0502762608230114,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05024925246834755,
+        0.05025210604071617,
+        0.0715012326836586
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000080",
+      "object_name": "vase.024",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        3.436532497406006,
+        3.341379165649414,
+        0.49181967973709106
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -3.065701484680176
+      ],
+      "scale": [
+        0.9999998807907104,
+        0.9999998807907104,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.050277210772037506,
+        -0.0502762608230114,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05024925246834755,
+        0.05025210604071617,
+        0.0715012326836586
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000081",
+      "object_name": "vase.026",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        3.50243878364563,
+        3.05332612991333,
+        0.8844178915023804
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        -3.123377799987793
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.050277210772037506,
+        -0.0502762608230114,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05024925246834755,
+        0.05025210604071617,
+        0.0715012326836586
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000082",
+      "object_name": "vase.030",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.18688473105430603,
+        1.2948499917984009,
+        0.6290838122367859
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        0.9283987283706665
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.050277210772037506,
+        -0.0502762608230114,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05024925246834755,
+        0.05025210604071617,
+        0.0715012326836586
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000083",
+      "object_name": "vase.037",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.24897393584251404,
+        1.557353138923645,
+        1.2111440896987915
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        1.5554126501083374
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.050277210772037506,
+        -0.0502762608230114,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.05024925246834755,
+        0.05025210604071617,
+        0.0715012326836586
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000084",
+      "object_name": "vase.049",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false,
+      "object_type": "MESH",
+      "locked": false,
+      "location_meters": [
+        0.1074548214673996,
+        1.1971616744995117,
+        0.028451964259147644
+      ],
+      "rotation_euler_rad": [
+        0.0,
+        -0.0,
+        3.0350589752197266
+      ],
+      "scale": [
+        0.9999998807907104,
+        0.9999998807907104,
+        1.0
+      ],
+      "local_bbox_min": [
+        -0.05745101720094681,
+        -0.05745101720094681,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.057451032102108,
+        0.057451032102108,
+        0.09048134833574295
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000085",
+      "object_name": "window_light.001",
+      "category": "light",
+      "is_collider": false,
+      "collider_only": false,
+      "object_type": "LIGHT",
+      "locked": false,
+      "location_meters": [
+        1.3390662670135498,
+        0.011762160807847977,
+        1.3627126216888428
+      ],
+      "rotation_euler_rad": [
+        -1.5707963705062866,
+        -4.2146844236867764e-08,
+        3.141592502593994
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000086",
+      "object_name": "window_light.002",
+      "category": "light",
+      "is_collider": false,
+      "collider_only": false,
+      "object_type": "LIGHT",
+      "locked": false,
+      "location_meters": [
+        3.737304210662842,
+        1.1052888631820679,
+        1.238283634185791
+      ],
+      "rotation_euler_rad": [
+        -1.570796251296997,
+        5.960463766996327e-08,
+        -1.570796251296997
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000087",
+      "object_name": "window_light.003",
+      "category": "light",
+      "is_collider": false,
+      "collider_only": false,
+      "object_type": "LIGHT",
+      "locked": false,
+      "location_meters": [
+        2.4174463748931885,
+        4.313930034637451,
+        1.3374419212341309
+      ],
+      "rotation_euler_rad": [
+        -1.5707963705062866,
+        -4.214685134229512e-08,
+        1.2644056823774008e-07
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "asset_uri": null
+    },
+    {
+      "instance_id": "obj-000088",
+      "object_name": "window_light.004",
+      "category": "light",
+      "is_collider": false,
+      "collider_only": false,
+      "object_type": "LIGHT",
+      "locked": false,
+      "location_meters": [
+        0.009991064667701721,
+        2.903140068054199,
+        1.258650779724121
+      ],
+      "rotation_euler_rad": [
+        -1.570796251296997,
+        7.16093850883226e-15,
+        1.570796251296997
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_bbox_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_bbox_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "asset_uri": null
+    }
+  ]
+}

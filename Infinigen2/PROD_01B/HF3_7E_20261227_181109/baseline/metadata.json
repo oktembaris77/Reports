@@ -1,0 +1,1162 @@
+{
+  "args": {
+    "generators": [
+      "room_livingroom_rand"
+    ],
+    "list": null,
+    "output": "/home/baris/infinigen_workflow/reports/HF3_7E_20261227_181109/baseline",
+    "seed": 9,
+    "frames": [
+      0,
+      0
+    ],
+    "exporter_frames": null,
+    "debug": null,
+    "loglevel": "INFO",
+    "passes": [
+      "IMAGE"
+    ],
+    "save_blend": null,
+    "layout_json": true,
+    "layout_assets": null,
+    "validate_layout": true,
+    "require_tv_viewing": true,
+    "retry_livingroom": true,
+    "clutter_level": null,
+    "score_layout": true,
+    "room_shape": "rectangle",
+    "custom_asset": [],
+    "openings": null,
+    "bedroom_access": false,
+    "equip_kitchen": false,
+    "dining_access": false,
+    "bathroom_access": false,
+    "mixed_office": false,
+    "object_controls": null,
+    "displacement_mode": "DISPLACEMENT",
+    "trace": null,
+    "trace_level": "GENERATORS",
+    "resolution": [
+      512,
+      512
+    ],
+    "samples": 1024,
+    "cpu_threads": 8,
+    "focal_length_mm": 15,
+    "cameras": [
+      0
+    ],
+    "fps": null,
+    "on_interrupt": "none",
+    "error_severity": [],
+    "sampling_noise_threshold": 0.005
+  },
+  "seed": "0x9",
+  "hardware": {
+    "username": "baris",
+    "hostname": "DESKTOP-JT3D0G1",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "cpu": "x86_64",
+    "gpus_all": [
+      "NVIDIA GeForce GTX 750 Ti, 2048 MiB"
+    ]
+  },
+  "generator_times": {
+    "room_livingroom_rand": 24.11038331599957
+  },
+  "scene_objects": [
+    {
+      "instance_id": "obj-000001",
+      "object_name": "Camera",
+      "category": "camera",
+      "is_collider": false,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000002",
+      "object_name": "alias",
+      "category": "structure",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000003",
+      "object_name": "alias_1",
+      "category": "structure",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000004",
+      "object_name": "alias_10",
+      "category": "throw_pillow",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000005",
+      "object_name": "alias_11",
+      "category": "throw_pillow",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000006",
+      "object_name": "alias_2",
+      "category": "structure",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000007",
+      "object_name": "alias_3",
+      "category": "structure",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000008",
+      "object_name": "alias_4",
+      "category": "structure",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000009",
+      "object_name": "alias_5",
+      "category": "structure",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000010",
+      "object_name": "alias_6",
+      "category": "structure",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000011",
+      "object_name": "alias_7",
+      "category": "structure",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000012",
+      "object_name": "alias_8",
+      "category": "structure",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000013",
+      "object_name": "alias_9",
+      "category": "structure",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000014",
+      "object_name": "bowl.003",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000015",
+      "object_name": "bowl.004",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000016",
+      "object_name": "circle_effect_wireframe.001",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000017",
+      "object_name": "circle_effect_wireframe.003",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000018",
+      "object_name": "cube_effect_taper.001",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000019",
+      "object_name": "cube_effect_taper.002",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000020",
+      "object_name": "cutout_spaced_instances.002",
+      "category": "structure",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000021",
+      "object_name": "cutout_spaced_instances.003",
+      "category": "structure",
+      "is_collider": false,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000022",
+      "object_name": "cutout_spaced_instances.005",
+      "category": "structure",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000023",
+      "object_name": "cutout_spaced_instances.006",
+      "category": "structure",
+      "is_collider": false,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000024",
+      "object_name": "house_ceiling",
+      "category": "structure",
+      "is_collider": false,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000025",
+      "object_name": "house_wall.01.00",
+      "category": "wall",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000026",
+      "object_name": "lamp_light.001",
+      "category": "light",
+      "is_collider": false,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000027",
+      "object_name": "lamp_light.002",
+      "category": "light",
+      "is_collider": false,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000028",
+      "object_name": "lamp_light.003",
+      "category": "light",
+      "is_collider": false,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000029",
+      "object_name": "lamp_light.004",
+      "category": "light",
+      "is_collider": false,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000030",
+      "object_name": "mesh_from_corners",
+      "category": "wall",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000031",
+      "object_name": "mesh_from_corners.001",
+      "category": "wall",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000032",
+      "object_name": "mesh_from_corners.002",
+      "category": "wall",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000033",
+      "object_name": "monitor",
+      "category": "tv",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000034",
+      "object_name": "plant_pot",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000035",
+      "object_name": "plant_pot.001",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000036",
+      "object_name": "plant_pot.003",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000037",
+      "object_name": "plant_pot.004",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000038",
+      "object_name": "plant_pot.005",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000039",
+      "object_name": "room_ceiling.00",
+      "category": "ceiling",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000040",
+      "object_name": "room_floor.00",
+      "category": "floor",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000041",
+      "object_name": "sky_sun_lamp",
+      "category": "light",
+      "is_collider": false,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000042",
+      "object_name": "sofa",
+      "category": "sofa",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000043",
+      "object_name": "sofa.001",
+      "category": "sofa",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000044",
+      "object_name": "storage_cell_shelf",
+      "category": "tv_stand",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000045",
+      "object_name": "storage_cell_shelf.001",
+      "category": "storage",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000046",
+      "object_name": "storage_cell_shelf.005",
+      "category": "storage",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000047",
+      "object_name": "storage_cell_shelf.007",
+      "category": "storage",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000048",
+      "object_name": "table_dining",
+      "category": "side_table",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000049",
+      "object_name": "uv_sphere_effect_bevel.001",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000050",
+      "object_name": "uv_sphere_effect_bevel.002",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000051",
+      "object_name": "vase.001",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000052",
+      "object_name": "vase.003",
+      "category": "decoration",
+      "is_collider": true,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000053",
+      "object_name": "wall_board_shelf",
+      "category": "structure",
+      "is_collider": false,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000054",
+      "object_name": "wall_full_window",
+      "category": "structure",
+      "is_collider": false,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000055",
+      "object_name": "window_light.002",
+      "category": "light",
+      "is_collider": false,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000056",
+      "object_name": "window_light.003",
+      "category": "light",
+      "is_collider": false,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000057",
+      "object_name": "window_light.004",
+      "category": "light",
+      "is_collider": false,
+      "collider_only": false
+    },
+    {
+      "instance_id": "obj-000058",
+      "object_name": "window_light.005",
+      "category": "light",
+      "is_collider": false,
+      "collider_only": false
+    }
+  ],
+  "base_tris": 269610,
+  "subdiv_tris": 14956734,
+  "render_time_sec": 0.0,
+  "exports": {},
+  "layout_validation": {
+    "status": "PASS",
+    "checks": [
+      {
+        "rule": "inside_floor_outline",
+        "status": "PASS",
+        "objects": [
+          "sofa"
+        ]
+      },
+      {
+        "rule": "inside_floor_outline",
+        "status": "PASS",
+        "objects": [
+          "sofa.001"
+        ]
+      },
+      {
+        "rule": "inside_floor_outline",
+        "status": "PASS",
+        "objects": [
+          "table_dining"
+        ]
+      },
+      {
+        "rule": "inside_floor_outline",
+        "status": "PASS",
+        "objects": [
+          "alias_10"
+        ]
+      },
+      {
+        "rule": "inside_floor_outline",
+        "status": "PASS",
+        "objects": [
+          "alias_11"
+        ]
+      },
+      {
+        "rule": "inside_floor_outline",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf"
+        ]
+      },
+      {
+        "rule": "inside_floor_outline",
+        "status": "PASS",
+        "objects": [
+          "monitor"
+        ]
+      },
+      {
+        "rule": "inside_floor_outline",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf.001"
+        ]
+      },
+      {
+        "rule": "inside_floor_outline",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf.005"
+        ]
+      },
+      {
+        "rule": "inside_floor_outline",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf.007"
+        ]
+      },
+      {
+        "rule": "floor_support",
+        "status": "PASS",
+        "objects": [
+          "sofa",
+          "room_floor.00"
+        ]
+      },
+      {
+        "rule": "floor_support",
+        "status": "PASS",
+        "objects": [
+          "sofa.001",
+          "room_floor.00"
+        ]
+      },
+      {
+        "rule": "floor_support",
+        "status": "PASS",
+        "objects": [
+          "table_dining",
+          "room_floor.00"
+        ]
+      },
+      {
+        "rule": "floor_support",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf",
+          "room_floor.00"
+        ]
+      },
+      {
+        "rule": "floor_support",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf.001",
+          "room_floor.00"
+        ]
+      },
+      {
+        "rule": "floor_support",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf.005",
+          "room_floor.00"
+        ]
+      },
+      {
+        "rule": "floor_support",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf.007",
+          "room_floor.00"
+        ]
+      },
+      {
+        "rule": "wall_intersection",
+        "status": "PASS",
+        "objects": [
+          "sofa"
+        ]
+      },
+      {
+        "rule": "wall_intersection",
+        "status": "PASS",
+        "objects": [
+          "sofa.001"
+        ]
+      },
+      {
+        "rule": "wall_intersection",
+        "status": "PASS",
+        "objects": [
+          "table_dining"
+        ]
+      },
+      {
+        "rule": "wall_intersection",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf"
+        ]
+      },
+      {
+        "rule": "wall_intersection",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf.001"
+        ]
+      },
+      {
+        "rule": "wall_intersection",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf.005"
+        ]
+      },
+      {
+        "rule": "wall_intersection",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf.007"
+        ]
+      },
+      {
+        "rule": "furniture_intersection",
+        "status": "PASS",
+        "objects": [
+          "sofa",
+          "sofa.001",
+          "table_dining",
+          "storage_cell_shelf",
+          "storage_cell_shelf.001",
+          "storage_cell_shelf.005",
+          "storage_cell_shelf.007"
+        ]
+      },
+      {
+        "rule": "tv_support",
+        "status": "PASS",
+        "objects": [
+          "monitor",
+          "storage_cell_shelf"
+        ]
+      },
+      {
+        "rule": "side_table_reach",
+        "status": "PASS",
+        "objects": [
+          "table_dining",
+          "sofa"
+        ]
+      },
+      {
+        "rule": "polygon_passage",
+        "status": "PASS",
+        "objects": [
+          "sofa",
+          "sofa.001",
+          "table_dining",
+          "storage_cell_shelf",
+          "storage_cell_shelf.001",
+          "storage_cell_shelf.005",
+          "storage_cell_shelf.007"
+        ]
+      },
+      {
+        "rule": "door_clearance",
+        "status": "N/A",
+        "objects": []
+      },
+      {
+        "rule": "coffee_table_reach",
+        "status": "N/A",
+        "objects": []
+      },
+      {
+        "rule": "rug_in_front",
+        "status": "N/A",
+        "objects": []
+      },
+      {
+        "rule": "coffee_table_rug_center",
+        "status": "N/A",
+        "objects": []
+      },
+      {
+        "rule": "decoration_support",
+        "status": "N/A",
+        "objects": []
+      }
+    ],
+    "passage": {
+      "status": "PASS",
+      "minimum_width_m": 0.6,
+      "connected_regions": 1,
+      "standing_regions": 1,
+      "clear_center_area_m2": 10.607
+    }
+  },
+  "room_boundary_rings": [
+    [
+      [
+        0.05,
+        0.05
+      ],
+      [
+        4.792069625854492,
+        0.05
+      ],
+      [
+        4.792069625854492,
+        5.553703498840332
+      ],
+      [
+        0.05,
+        5.553703498840332
+      ]
+    ]
+  ],
+  "room_walls": [
+    {
+      "wall": 0,
+      "start": [
+        0.05,
+        5.553703498840332
+      ],
+      "end": [
+        0.05,
+        0.04999999999999982
+      ],
+      "length": 5.503703498840332
+    },
+    {
+      "wall": 1,
+      "start": [
+        0.05,
+        0.05
+      ],
+      "end": [
+        4.792069625854492,
+        0.05
+      ],
+      "length": 4.7420696258544925
+    },
+    {
+      "wall": 2,
+      "start": [
+        4.792069625854492,
+        5.553703498840332
+      ],
+      "end": [
+        0.04999999999999982,
+        5.553703498840332
+      ],
+      "length": 4.7420696258544925
+    },
+    {
+      "wall": 3,
+      "start": [
+        4.792069625854492,
+        0.05
+      ],
+      "end": [
+        4.792069625854492,
+        5.553703498840332
+      ],
+      "length": 5.503703498840332
+    }
+  ],
+  "seating_attempts": 1,
+  "tv_viewing": {
+    "status": "PASS",
+    "checks": [
+      {
+        "tv": "monitor",
+        "viewers": [
+          "sofa.001"
+        ],
+        "status": "PASS",
+        "preference_score": 0.6750776382918224
+      }
+    ]
+  },
+  "layout_quality": {
+    "status": "PASS",
+    "eligible": true,
+    "soft_score": 83.75,
+    "hard_rules": [
+      {
+        "rule": "inside_floor_outline",
+        "status": "PASS",
+        "objects": [
+          "sofa"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "inside_floor_outline",
+        "status": "PASS",
+        "objects": [
+          "sofa.001"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "inside_floor_outline",
+        "status": "PASS",
+        "objects": [
+          "table_dining"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "inside_floor_outline",
+        "status": "PASS",
+        "objects": [
+          "alias_10"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "inside_floor_outline",
+        "status": "PASS",
+        "objects": [
+          "alias_11"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "inside_floor_outline",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "inside_floor_outline",
+        "status": "PASS",
+        "objects": [
+          "monitor"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "inside_floor_outline",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf.001"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "inside_floor_outline",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf.005"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "inside_floor_outline",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf.007"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "floor_support",
+        "status": "PASS",
+        "objects": [
+          "sofa",
+          "room_floor.00"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "floor_support",
+        "status": "PASS",
+        "objects": [
+          "sofa.001",
+          "room_floor.00"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "floor_support",
+        "status": "PASS",
+        "objects": [
+          "table_dining",
+          "room_floor.00"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "floor_support",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf",
+          "room_floor.00"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "floor_support",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf.001",
+          "room_floor.00"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "floor_support",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf.005",
+          "room_floor.00"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "floor_support",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf.007",
+          "room_floor.00"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "wall_intersection",
+        "status": "PASS",
+        "objects": [
+          "sofa"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "wall_intersection",
+        "status": "PASS",
+        "objects": [
+          "sofa.001"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "wall_intersection",
+        "status": "PASS",
+        "objects": [
+          "table_dining"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "wall_intersection",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "wall_intersection",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf.001"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "wall_intersection",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf.005"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "wall_intersection",
+        "status": "PASS",
+        "objects": [
+          "storage_cell_shelf.007"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "furniture_intersection",
+        "status": "PASS",
+        "objects": [
+          "sofa",
+          "sofa.001",
+          "table_dining",
+          "storage_cell_shelf",
+          "storage_cell_shelf.001",
+          "storage_cell_shelf.005",
+          "storage_cell_shelf.007"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "tv_support",
+        "status": "PASS",
+        "objects": [
+          "monitor",
+          "storage_cell_shelf"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "side_table_reach",
+        "status": "PASS",
+        "objects": [
+          "table_dining",
+          "sofa"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "polygon_passage",
+        "status": "PASS",
+        "objects": [
+          "sofa",
+          "sofa.001",
+          "table_dining",
+          "storage_cell_shelf",
+          "storage_cell_shelf.001",
+          "storage_cell_shelf.005",
+          "storage_cell_shelf.007"
+        ],
+        "reason": "The geometry satisfied the check."
+      },
+      {
+        "rule": "door_clearance",
+        "status": "N/A",
+        "objects": [],
+        "reason": "The required scene relationship is absent."
+      },
+      {
+        "rule": "coffee_table_reach",
+        "status": "N/A",
+        "objects": [],
+        "reason": "The required scene relationship is absent."
+      },
+      {
+        "rule": "rug_in_front",
+        "status": "N/A",
+        "objects": [],
+        "reason": "The required scene relationship is absent."
+      },
+      {
+        "rule": "coffee_table_rug_center",
+        "status": "N/A",
+        "objects": [],
+        "reason": "The required scene relationship is absent."
+      },
+      {
+        "rule": "decoration_support",
+        "status": "N/A",
+        "objects": [],
+        "reason": "The required scene relationship is absent."
+      },
+      {
+        "rule": "required_seating",
+        "status": "PASS",
+        "objects": [
+          "sofa",
+          "sofa.001"
+        ],
+        "reason": "The room has seating."
+      },
+      {
+        "rule": "tv_viewing",
+        "status": "PASS",
+        "objects": [
+          "monitor",
+          "sofa.001"
+        ],
+        "reason": "At least one sofa has a usable view."
+      }
+    ],
+    "soft_rules": [
+      {
+        "rule": "free_floor_area",
+        "status": "SCORED",
+        "score": 100.0,
+        "weight": 2,
+        "detail": {
+          "free_fraction": 0.7241,
+          "full_score_at": 0.65
+        }
+      },
+      {
+        "rule": "coffee_table_reach_margin",
+        "status": "N/A",
+        "score": null,
+        "weight": 1,
+        "detail": {
+          "gaps_m": [],
+          "preferred_gap_m": 0.45
+        }
+      },
+      {
+        "rule": "tv_viewing_alignment",
+        "status": "SCORED",
+        "score": 67.51,
+        "weight": 2,
+        "detail": {}
+      },
+      {
+        "rule": "requested_clutter",
+        "status": "N/A",
+        "score": null,
+        "weight": 1,
+        "detail": {
+          "level": null,
+          "placed_by_category": {
+            "floor_decoration": 0,
+            "surface_decoration": 0,
+            "small_clutter": 0
+          },
+          "actual_per_m2": 0.0,
+          "target_per_m2": null
+        }
+      }
+    ]
+  }
+}
