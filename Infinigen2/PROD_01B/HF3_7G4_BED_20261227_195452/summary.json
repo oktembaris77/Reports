@@ -1,0 +1,81 @@
+{
+  "stage": "PROD_01B_HF3_7G4_G7",
+  "status": "PARTIAL",
+  "base_commit": "31c5cffe357a7bae6a91bf78b7330232d7b639f8",
+  "branch": "layout-enhancement-v2",
+  "unit_tests": {
+    "passed": 82,
+    "failed": 0
+  },
+  "blender_cases": [
+    {
+      "case": "living",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "case": "dining",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "case": "kitchen",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "case": "bathroom",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "case": "bedroom",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "case": "pillow_reject",
+      "status": "PASS",
+      "exit_code": 1
+    },
+    {
+      "case": "relation_reject",
+      "status": "PASS",
+      "exit_code": 1
+    }
+  ],
+  "source_state": "uncommitted working tree",
+  "open": [
+    "G.4 remaining category and seed coverage",
+    "G.5-G.7 all movable groups including TV and storage joint search",
+    "G.8-G.9 full quality and Blender acceptance",
+    "G.10 and later stages remain pending"
+  ],
+  "docker_started": false,
+  "source_sha256": {
+    "src/infinigen2/generate.py": "f00bfa10bd5152418e1255837f5f0203c70660cb9d4841d5a724ad65bb380e24",
+    "src/infinigen2/scenes/placement/object_controls.py": "4205a3b4b98d8bfddff3bb9dba1a2c0dfed615a7abdb6a44abb99af9549abac8",
+    "src/infinigen2/scenes/placement/relations.py": "8af7339c1801db588814cc1a0a9e2b3ae3b6cc080b1a02267cfa318720d5bbe6",
+    "src/infinigen2/scenes/placement/validation.py": "368e499d1a7817e9fc83840708c53fe109c7eaceabd9d49aef98f79bc0f3e891",
+    "src/infinigen2/scenes/room/room.py": "578de91e0fba9697e3e3391fdfc532607a8b206de50d5ae34877da10f682b675",
+    "src/infinigen2/scenes/room/sofa_setup.py": "a40497ff31e7594120230d0cc84eca0bc870374685444599ba5b99aedf1c4f33",
+    "src/infinigen2/scenes/room/seating_relationships.py": "4fb17949c36c4483266a302c28ad8ab38325199c0dbf63951c252955a989c120",
+    "src/infinigen2/scenes/room/dining_table_setup.py": "d50b86f283de3c55dde1b1d0663855ee8be5b9f22da87d25f20d2cd4e0e256b9",
+    "src/infinigen2/scenes/room/kitchen_appliances.py": "3bf6247c9a61b6522e8283a8778ccbfece3dc1b173aec5c7f0f2ca839e02df4f",
+    "src/infinigen2/scenes/room/kitchen_setup.py": "cb8851679cc052bf6427e5c9cc5c83ebf94068679132a6501497b32587c4f310",
+    "src/infinigen2/scenes/room/bathroom_setup.py": "6ce001637a4798cca51cff8e9f44d89303fb56678e7752bf580722e5335889b4",
+    "tests/infinigen2/test_layout_relations.py": "615fd2143d60aaaf1b248e0a093cecb9dd1163c3ddf46e92af16b27024b714c4",
+    "tests/infinigen2/test_livingroom_seating.py": "f31d26097e50084b0d240b19a2876ef59bb9bda8206abe2d9e9b59d6be0a0057",
+    "scripts/test_prod_hf3_7g4_blender.py": "5651f7f400a98e8eab702be6349c42b8883735200aa88696437753adc60f6b96",
+    "src/infinigen2/scenes/placement/constraint_search.py": "f7ec975c855238544b0dbfd68c919fc9941d0b3fd5d99af8a3dcfb8cf4c6a069",
+    "tests/infinigen2/test_constraint_search.py": "eb221d0874280e0846bc35be2dc70f6b0a554e8b465730e0b49af68b0406e1ce",
+    "src/infinigen2/scenes/room/bed_setup.py": "af748347c7f3b846c6ba24213c07a2ef7d51f2daa692f7b46e0dba1eab8e2e19"
+  },
+  "quality_search": {
+    "complete_solutions_compared": 4,
+    "rules": [
+      "free_floor_area",
+      "coffee_table_reach_margin"
+    ]
+  }
+}
