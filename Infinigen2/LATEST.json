@@ -1,47 +1,45 @@
 {
   "stage": "PROD_01B_HF3_7D",
-  "status": "REVIEW",
+  "status": "NO_MATCH",
   "room": "livingroom",
-  "quality_baseline_used": false,
+  "quality_baseline_used": true,
   "requested_counts": {
     "sofa": 2,
     "tv": 1
   },
   "attempts": [
     {
-      "seed": 5,
-      "exit_code": 0,
-      "status": "REJECTED"
-    },
-    {
-      "seed": 6,
-      "exit_code": 0,
-      "status": "REJECTED"
-    },
-    {
-      "seed": 7,
-      "exit_code": 0,
-      "status": "REJECTED"
-    },
-    {
-      "seed": 8,
-      "exit_code": 0,
-      "status": "CANDIDATE",
-      "score": 81.63
-    },
-    {
-      "seed": 9,
-      "exit_code": 0,
-      "status": "CANDIDATE",
-      "score": 83.75
-    },
-    {
       "seed": 10,
+      "exit_code": 0,
+      "status": "REJECTED"
+    },
+    {
+      "seed": 11,
+      "exit_code": 0,
+      "status": "REJECTED"
+    },
+    {
+      "seed": 12,
+      "exit_code": 0,
+      "status": "REJECTED"
+    },
+    {
+      "seed": 13,
+      "exit_code": 0,
+      "status": "REJECTED"
+    },
+    {
+      "seed": 14,
+      "exit_code": 0,
+      "status": "REJECTED"
+    },
+    {
+      "seed": 15,
       "exit_code": 0,
       "status": "REJECTED"
     }
   ],
-  "selected_seed": 9,
-  "selected_score": 83.75,
-  "run": "PROD_01B_HF3_7D_20261227_144603_5ffdeb"
+  "selected_seed": null,
+  "selected_score": null,
+  "run": "PROD_01B_HF3_7D_20261227_153931_2e5fd2"
 }
