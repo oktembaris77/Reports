@@ -1,0 +1,214 @@
+{
+  "stage": "PROD.01A",
+  "run": "PROD_01A_20261227_145529_1123",
+  "status": "FAIL",
+  "cases": [
+    {
+      "shape": "rectangle",
+      "seed": 3,
+      "status": "FAIL",
+      "exit_code": 1,
+      "error_type": "AssertionError",
+      "elapsed_sec": 105.06,
+      "permission_errors": [
+        {
+          "errno": 13,
+          "errno_name": "EACCES",
+          "frames": [
+            {
+              "file": "teardown.py",
+              "line": 53,
+              "function": "skip_teardown_on_exit"
+            },
+            {
+              "file": "generate.py",
+              "line": 1335,
+              "function": "main"
+            },
+            {
+              "file": "generate.py",
+              "line": 1281,
+              "function": "_main"
+            },
+            {
+              "file": "hardware_info.py",
+              "line": 69,
+              "function": "get_hardware_info"
+            },
+            {
+              "file": "hardware_info.py",
+              "line": 29,
+              "function": "_detect_gpus"
+            },
+            {
+              "file": "subprocess.py",
+              "line": 548,
+              "function": "run"
+            },
+            {
+              "file": "subprocess.py",
+              "line": 1026,
+              "function": "__init__"
+            },
+            {
+              "file": "subprocess.py",
+              "line": 1955,
+              "function": "_execute_child"
+            }
+          ],
+          "targets": []
+        }
+      ],
+      "output_state": {
+        "scene.blend": {
+          "exists": true
+        },
+        "metadata.json": {
+          "exists": false
+        },
+        "layout.json": {
+          "exists": false
+        }
+      }
+    },
+    {
+      "shape": "l",
+      "seed": 3,
+      "status": "FAIL",
+      "exit_code": 1,
+      "error_type": "AssertionError",
+      "elapsed_sec": 48.93,
+      "permission_errors": [
+        {
+          "errno": 13,
+          "errno_name": "EACCES",
+          "frames": [
+            {
+              "file": "teardown.py",
+              "line": 53,
+              "function": "skip_teardown_on_exit"
+            },
+            {
+              "file": "generate.py",
+              "line": 1335,
+              "function": "main"
+            },
+            {
+              "file": "generate.py",
+              "line": 1281,
+              "function": "_main"
+            },
+            {
+              "file": "hardware_info.py",
+              "line": 69,
+              "function": "get_hardware_info"
+            },
+            {
+              "file": "hardware_info.py",
+              "line": 29,
+              "function": "_detect_gpus"
+            },
+            {
+              "file": "subprocess.py",
+              "line": 548,
+              "function": "run"
+            },
+            {
+              "file": "subprocess.py",
+              "line": 1026,
+              "function": "__init__"
+            },
+            {
+              "file": "subprocess.py",
+              "line": 1955,
+              "function": "_execute_child"
+            }
+          ],
+          "targets": []
+        }
+      ],
+      "output_state": {
+        "scene.blend": {
+          "exists": true
+        },
+        "metadata.json": {
+          "exists": false
+        },
+        "layout.json": {
+          "exists": false
+        }
+      }
+    },
+    {
+      "shape": "u",
+      "seed": 3,
+      "status": "FAIL",
+      "exit_code": 1,
+      "error_type": "AssertionError",
+      "elapsed_sec": 106.88,
+      "permission_errors": [
+        {
+          "errno": 13,
+          "errno_name": "EACCES",
+          "frames": [
+            {
+              "file": "teardown.py",
+              "line": 53,
+              "function": "skip_teardown_on_exit"
+            },
+            {
+              "file": "generate.py",
+              "line": 1335,
+              "function": "main"
+            },
+            {
+              "file": "generate.py",
+              "line": 1281,
+              "function": "_main"
+            },
+            {
+              "file": "hardware_info.py",
+              "line": 69,
+              "function": "get_hardware_info"
+            },
+            {
+              "file": "hardware_info.py",
+              "line": 29,
+              "function": "_detect_gpus"
+            },
+            {
+              "file": "subprocess.py",
+              "line": 548,
+              "function": "run"
+            },
+            {
+              "file": "subprocess.py",
+              "line": 1026,
+              "function": "__init__"
+            },
+            {
+              "file": "subprocess.py",
+              "line": 1955,
+              "function": "_execute_child"
+            }
+          ],
+          "targets": []
+        }
+      ],
+      "output_state": {
+        "scene.blend": {
+          "exists": true
+        },
+        "metadata.json": {
+          "exists": false
+        },
+        "layout.json": {
+          "exists": false
+        }
+      }
+    }
+  ],
+  "visual_acceptance": "PENDING",
+  "commercial_license": "DEFERRED",
+  "diagnostics_scope": "permission errno and generator frames; paths filtered; no regeneration"
+}
