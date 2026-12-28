@@ -1,6 +1,40 @@
 {
-  "stage": "PROD_01B_HF3_7G4_G7",
+  "stage": "PROD_01B_HF3_7G47_STORAGE",
   "status": "PARTIAL",
-  "run": "HF3_7G4_BED_20261227_195452",
-  "report_path": "Infinigen2/PROD_01B/HF3_7G4_BED_20261227_195452"
+  "source_commit": "cba4cb50b013abe922f07d033da5d6e50f852f56",
+  "requested_counts": {
+    "sofa": 2,
+    "armchair": 1,
+    "tv": 1,
+    "coffee_table": 1,
+    "storage": 3
+  },
+  "regression": {
+    "passed": 111,
+    "failed": 0,
+    "files": 17
+  },
+  "attempts": [
+    {
+      "seed": 5,
+      "exit_code": 1,
+      "status": "SEARCH_EXHAUSTED"
+    },
+    {
+      "seed": 8,
+      "exit_code": 0,
+      "status": "PASS",
+      "score": 96.65
+    },
+    {
+      "seed": 17,
+      "exit_code": 1,
+      "status": "SEARCH_EXHAUSTED"
+    }
+  ],
+  "limitations": [
+    "Search exhaustion does not prove physical impossibility.",
+    "Only living room required storage retry is integrated; full joint optimization remains open."
+  ],
+  "run": "PROD_01B_HF3_7G47_STORAGE_20261228_091158_77f472"
 }
