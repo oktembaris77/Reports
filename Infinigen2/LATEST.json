@@ -1,40 +1,142 @@
 {
-  "stage": "PROD_01B_HF3_7G47_STORAGE",
-  "status": "PARTIAL",
-  "source_commit": "cba4cb50b013abe922f07d033da5d6e50f852f56",
-  "requested_counts": {
-    "sofa": 2,
-    "armchair": 1,
-    "tv": 1,
-    "coffee_table": 1,
-    "storage": 3
-  },
+  "stage": "PROD_01B_HF3_7G47_JOINT",
+  "status": "PASS",
+  "source_commit": "65bc86efbff7f57b9c69ee5d84016938e2703ee4",
+  "scope": "Native reference rooms; joint optimization of living-room furniture and mixed office. Broader room and category generalization remains HF3.8A.",
   "regression": {
-    "passed": 111,
-    "failed": 0,
-    "files": 17
+    "passed": 133,
+    "files": 21
+  },
+  "blender": {
+    "passed": 10,
+    "total": 10,
+    "cases": [
+      {
+        "case": "living",
+        "status": "PASS",
+        "exit_code": 0,
+        "physics": "PASS",
+        "tv_viewing": "PASS"
+      },
+      {
+        "case": "dining",
+        "status": "PASS",
+        "exit_code": 0,
+        "physics": "PASS"
+      },
+      {
+        "case": "kitchen",
+        "status": "PASS",
+        "exit_code": 0,
+        "physics": "PASS"
+      },
+      {
+        "case": "bathroom",
+        "status": "PASS",
+        "exit_code": 0,
+        "physics": "PASS"
+      },
+      {
+        "case": "bedroom",
+        "status": "PASS",
+        "exit_code": 0,
+        "physics": "PASS"
+      },
+      {
+        "case": "pillow_reject",
+        "status": "PASS",
+        "exit_code": 1
+      },
+      {
+        "case": "relation_reject",
+        "status": "PASS",
+        "exit_code": 1
+      },
+      {
+        "case": "living_full",
+        "status": "PASS",
+        "exit_code": 0,
+        "physics": "PASS",
+        "quality": "PASS",
+        "score": 96.66,
+        "tv_viewing": "PASS"
+      },
+      {
+        "case": "living_core",
+        "status": "PASS",
+        "exit_code": 0,
+        "physics": "PASS",
+        "quality": "PASS",
+        "score": 96.68,
+        "tv_viewing": "PASS"
+      },
+      {
+        "case": "living_office",
+        "status": "PASS",
+        "exit_code": 0,
+        "physics": "PASS",
+        "quality": "PASS",
+        "score": 99.81,
+        "tv_viewing": "PASS"
+      }
+    ]
   },
   "attempts": [
     {
       "seed": 5,
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "seed": 5,
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "seed": 5,
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "seed": 5,
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "seed": 5,
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "seed": 5,
       "exit_code": 1,
-      "status": "SEARCH_EXHAUSTED"
+      "status": "PASS"
+    },
+    {
+      "seed": 5,
+      "exit_code": 1,
+      "status": "PASS"
     },
     {
       "seed": 8,
       "exit_code": 0,
-      "status": "PASS",
-      "score": 96.65
+      "status": "PASS"
     },
     {
-      "seed": 17,
-      "exit_code": 1,
-      "status": "SEARCH_EXHAUSTED"
+      "seed": 8,
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "seed": 8,
+      "exit_code": 0,
+      "status": "PASS"
     }
   ],
-  "limitations": [
-    "Search exhaustion does not prove physical impossibility.",
-    "Only living room required storage retry is integrated; full joint optimization remains open."
+  "notes": [
+    "Expected rejections count as PASS only when generation rejects and emits failure evidence.",
+    "Search is bounded. Exhausting the budget does not prove physical infeasibility.",
+    "No claim of success for every seed or arbitrary category combination."
   ],
-  "run": "PROD_01B_HF3_7G47_STORAGE_20261228_091158_77f472"
+  "run": "PROD_01B_HF3_7G47_JOINT_20261228_110600_f9d737"
 }
